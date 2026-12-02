@@ -1,0 +1,36 @@
+# ==========================================================================
+# Adin Branding — Apache configuration for shared hosting (DirectAdmin)
+# Upload together with index.html, css/, js/ and assets/ into public_html
+# ==========================================================================
+
+DirectoryIndex index.html
+
+<IfModule mod_autoindex.c>
+  Options -Indexes
+</IfModule>
+
+# --- Compression -----------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+  AddOutputFilterByType DEFLATE application/javascript application/json
+  AddOutputFilterByType DEFLATE image/svg+xml
+</IfModule>
+
+# --- Browser caching -------------------------------------------------------
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 1 hour"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+</IfModule>
+
+# --- Baseline security headers --------------------------------------------
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# --- Friendly error page (falls back to the homepage) ----------------------
+ErrorDocument 404 /index.html
