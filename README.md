@@ -1,7 +1,8 @@
-# Adin Branding
+# آدین برندینگ (Adinbranding)
 
 A complete, production-ready static website for a personal development, self-awareness,
-personal branding and business-growth practice.
+personal branding and business-growth practice — written in Persian (RTL) with a purple
+brand identity.
 
 Built with semantic HTML5, a single modular stylesheet and a small vanilla JavaScript file.
 No build step, no framework, no dependencies — upload and it runs.
@@ -21,7 +22,7 @@ No build step, no framework, no dependencies — upload and it runs.
 │   └── main.js             # Header state, mobile nav, reveals, slider, form
 └── assets/
     └── images/             # Optimised WebP photography (all < 310 KB)
-        ├── hero-portrait.webp
+        ├── hero-reference.jpg  # uploaded brand reference, used in the hero
         ├── about-portrait.webp
         ├── service-development.webp
         ├── service-awareness.webp
@@ -62,14 +63,22 @@ the domain root or from a subdirectory without any changes.
 
 | Token | Value | Use |
 | --- | --- | --- |
-| Bone | `#F8F7F4` | Page canvas |
-| Obsidian | `#1A1A1A` | Primary text, dark sections |
-| Sandstone | `#A68B75` | Accents, active states, hover fills |
-| Sandstone ink | `#7A6552` | Small text on light (AA contrast) |
+| Canvas | `#F8F5FC` | Page background |
+| White | `#FFFFFF` | Cards, surfaces |
+| Soft lilac | `#E8DDF8` | Tinted sections, washes |
+| Lavender | `#A98BE8` | Numbers, ornaments, muted accents |
+| Royal violet | `#7846C8` | Gradient start, hover states |
+| Primary | `#6A35B8` | Links, labels, focus rings, buttons |
+| Deep purple | `#452078` | Gradient end, dark sections, footer |
+| Ink | `#241041` | Headings (purple-black, never pure black) |
 
-- **Headings:** Playfair Display (serif), 30–62 px, fluid via `clamp()`
-- **Body:** Inter (sans), 17 px, line-height 1.7
-- **Grid:** 12-column asymmetric editorial layout, 1 px hairline separators
+- **Language & direction:** Persian (`lang="fa"`, `dir="rtl"`), logical CSS properties
+  throughout; arrows are mirrored with `scaleX(-1)`
+- **Type:** Vazirmatn (300–800) for both headings and body — one family, weight and
+  scale carry the hierarchy. No `letter-spacing` or `text-transform`, which break
+  Arabic-script joining
+- **Numerals:** Persian digits (`۰۱`–`۰۴`, `۱۲`, `۱۴۰۵`) in all visible copy
+- **Grid:** Asymmetric editorial layout, 1 px hairline separators in `--line` purple
 - **Motion:** IntersectionObserver reveal on scroll, grayscale→colour image hover,
   fully disabled under `prefers-reduced-motion`
 

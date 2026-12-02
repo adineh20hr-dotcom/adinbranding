@@ -24,7 +24,7 @@
   function setMenu(open) {
     if (!toggle || !mobileNav) return;
     toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+    toggle.setAttribute("aria-label", open ? "بستن منوی راهبری" : "باز کردن منوی راهبری");
     mobileNav.hidden = !open;
     body.classList.toggle("is-locked", open);
   }
@@ -170,14 +170,14 @@
 
       if (!pattern.test(value)) {
         input.setAttribute("aria-invalid", "true");
-        message.textContent = "Please enter a valid email address.";
+        message.textContent = "لطفاً یک نشانی ایمیل معتبر وارد کنید.";
         message.classList.add("is-error");
         input.focus();
         return;
       }
 
       input.removeAttribute("aria-invalid");
-      message.textContent = "Thank you — you are on the list. Look for the next letter.";
+      message.textContent = "سپاسگزاریم — شما در فهرست هستید. منتظر نامه بعدی باشید.";
       message.classList.add("is-success");
       form.reset();
     });
@@ -191,11 +191,7 @@
     });
   }
 
-  /* ---------- 7. Footer year ---------- */
-  var year = document.getElementById("year");
-  if (year) year.textContent = String(new Date().getFullYear());
-
-  /* ---------- 8. Single scroll listener ---------- */
+  /* ---------- 7. Single scroll listener ---------- */
   var ticking = false;
   window.addEventListener("scroll", function () {
     if (ticking) return;
