@@ -191,7 +191,19 @@
     });
   }
 
-  /* ---------- 7. Single scroll listener ---------- */
+  /* ---------- 7. Hero scene scroll progress ---------- */
+  var heroSection = document.querySelector(".hero");
+
+  function onScrollHero() {
+    if (!heroSection || reduceMotion) return;
+    var height = heroSection.offsetHeight || 1;
+    var progress = Math.min(1, Math.max(0, window.scrollY / height));
+    heroSection.style.setProperty("--hero-p", progress.toFixed(3));
+  }
+
+  onScrollHero();
+
+  /* ---------- 8. Single scroll listener ---------- */
   var ticking = false;
   window.addEventListener("scroll", function () {
     if (ticking) return;
@@ -199,6 +211,7 @@
     window.requestAnimationFrame(function () {
       onScrollHeader();
       runSpy();
+      onScrollHero();
       ticking = false;
     });
   }, { passive: true });
