@@ -1,0 +1,843 @@
+/*
+Theme Name: Adin Elementor
+Theme URI: https://adinbranding.com
+Author: Adinbranding
+Description: قالب مینیمال و راست‌به‌چپ آدین برندینگ برای ساخت کامل صفحه با المنتور. طراحی دارک لاکچری، رنگ‌های سرمه‌ای و فیروزه‌ای، فونت وزیرمتن.
+Version: 1.1.1
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: adin-elementor
+Tags: rtl-language-support, custom-colors, custom-menu, editor-style, full-width-template
+*/
+
+/* ==========================================================================
+   1. Tokens
+   ========================================================================== */
+:root {
+  --navy: #0A2456;
+  --navy-deep: #061634;
+  --navy-ink: #04102A;
+  --navy-elev: #0D2C63;
+
+  --turquoise: #1BC7C8;
+  --turquoise-soft: #7FE3E3;
+  --turquoise-ink: #04182F;
+  --red: #FF0506;
+
+  --white: #FFFFFF;
+  --text: rgba(255, 255, 255, 0.94);
+  --muted: rgba(233, 240, 255, 0.66);
+  --muted-strong: rgba(233, 240, 255, 0.8);
+
+  --line: rgba(255, 255, 255, 0.12);
+  --line-soft: rgba(255, 255, 255, 0.08);
+  --line-turq: rgba(27, 199, 200, 0.32);
+
+  --font: "Vazirmatn", "Segoe UI", Tahoma, system-ui, sans-serif;
+
+  --shell: 1320px;
+  --pad: clamp(1.25rem, 4vw, 3.5rem);
+  --header-h: 84px;
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* ==========================================================================
+   2. Base
+   ========================================================================== */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 14px);
+}
+
+body {
+  margin: 0;
+  background: var(--navy-deep);
+  color: var(--muted);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.95;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, p, figure, blockquote, ul, ol { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+
+img { display: block; max-width: 100%; height: auto; }
+
+a { color: inherit; text-decoration: none; }
+
+::selection { background: var(--turquoise); color: var(--turquoise-ink); }
+
+:focus-visible { outline: 2px solid var(--turquoise); outline-offset: 3px; border-radius: 4px; }
+
+/* ==========================================================================
+   3. Elementor bridge — removes Elementor's own spacing so the design
+      system below controls the rhythm
+   ========================================================================== */
+.elementor-section .elementor-widget:not(:last-child) { margin-bottom: 0; }
+
+.adin-sec.elementor-section > .elementor-container,
+.adin-nav.elementor-section > .elementor-container,
+.adin-hero.elementor-section > .elementor-container,
+.adin-cta.elementor-section > .elementor-container,
+.adin-footer.elementor-section > .elementor-container,
+.adin-strip.elementor-section > .elementor-container {
+  max-width: var(--shell);
+  padding-inline: var(--pad);
+}
+
+.adin-sec.elementor-section,
+.adin-cta.elementor-section,
+.adin-footer.elementor-section { padding-block: 0; }
+
+.adin-sec .elementor-column,
+.adin-hero .elementor-column,
+.adin-cta .elementor-column,
+.adin-footer .elementor-column { padding: 0; }
+
+/* ==========================================================================
+   4. Section shell
+   ========================================================================== */
+.elementor-section.adin-sec { padding-block: clamp(4rem, 8vw, 7.5rem); }
+
+.elementor-section.adin-sec--tint {
+  background:
+    radial-gradient(900px 420px at 88% 0%, rgba(27, 199, 200, 0.08), transparent 65%),
+    linear-gradient(180deg, #0A2456 0%, #082047 100%);
+  border-block: 1px solid var(--line-soft);
+}
+
+.adin-label .elementor-widget-container p {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--turquoise);
+  line-height: 1.6;
+}
+
+.adin-label--light .elementor-widget-container p { color: var(--turquoise-soft); }
+
+.adin-title .elementor-heading-title {
+  font-family: var(--font);
+  font-weight: 700;
+  font-size: clamp(1.35rem, 2.3vw, 2rem);
+  line-height: 1.65;
+  color: var(--white);
+  margin: 0;
+}
+
+.adin-intro .elementor-widget-container p {
+  max-width: 52ch;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.adin-head .elementor-widget:not(:last-child) { margin-bottom: 1rem; }
+.adin-head { margin-bottom: clamp(2.25rem, 4.5vw, 4rem); }
+
+/* ==========================================================================
+   5. Buttons & links
+   ========================================================================== */
+.adin-btn .elementor-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0 1.7rem;
+  border-radius: 999px;
+  background: var(--turquoise);
+  color: var(--turquoise-ink);
+  font-family: var(--font);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  box-shadow: 0 16px 34px -18px rgba(27, 199, 200, 0.75);
+  transition: background-color 0.4s var(--ease), color 0.4s var(--ease),
+              transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+.adin-btn .elementor-button:hover {
+  background: var(--turquoise-soft);
+  color: var(--turquoise-ink);
+  transform: translateY(-2px);
+}
+
+.adin-btn--light .elementor-button {
+  background: var(--white);
+  color: var(--navy-ink);
+  box-shadow: none;
+}
+.adin-btn--light .elementor-button:hover {
+  background: transparent;
+  color: var(--white);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+}
+
+.adin-btn--ghost .elementor-button {
+  background: transparent;
+  color: var(--white);
+  box-shadow: none;
+  padding-inline: 0.35rem;
+}
+.adin-btn--ghost .elementor-button:hover { background: transparent; color: var(--turquoise-soft); }
+
+.adin-linkbtn .elementor-button {
+  display: inline-flex;
+  min-height: 0;
+  padding: 0 0 0.35rem;
+  border-radius: 0;
+  border-bottom: 1px solid currentColor;
+  background: transparent;
+  box-shadow: none;
+  color: var(--turquoise);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.adin-linkbtn .elementor-button:hover { background: transparent; color: var(--turquoise-soft); transform: none; }
+
+/* ==========================================================================
+   6. Navigation (part of the Elementor page)
+   ========================================================================== */
+/* Floating glass bar: the section itself is transparent, the container is the frame. */
+.elementor-section.adin-nav {
+  position: fixed;
+  inset: 18px 0 auto 0;
+  z-index: 100;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+
+.adin-nav > .elementor-container {
+  max-width: var(--shell);
+  min-height: 64px;
+  padding: 0.4rem clamp(0.85rem, 1.6vw, 1.35rem);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 20px;
+  background: rgba(6, 22, 52, 0.42);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+  box-shadow: 0 18px 42px -32px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+.adin-nav .elementor-container { align-items: center; }
+.adin-nav .elementor-column { align-self: center; }
+.adin-brand .elementor-container { align-items: center; gap: 0.5rem; }
+.adin-brand-name .elementor-heading-title,
+.adin-brand-suffix .elementor-heading-title { text-align: left; }
+
+.adin-brand-mark img {
+  display: block;
+  width: 26px;
+  height: auto;
+  filter: drop-shadow(0 0 14px rgba(27, 199, 200, 0.35));
+}
+.adin-brand-name .elementor-heading-title {
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: 0.19em;
+  line-height: 1.1;
+  color: var(--white);
+  direction: ltr;
+}
+.adin-brand-suffix .elementor-heading-title {
+  font-family: var(--font);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.205em;
+  line-height: 1.1;
+  color: var(--white);
+  direction: ltr;
+}
+
+.adin-navlinks .elementor-icon-list-items { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem clamp(0.6rem, 1.3vw, 1.35rem); }
+.adin-navlinks .elementor-icon-list-item { padding: 0; }
+.adin-navlinks .elementor-icon-list-text {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--white);
+  opacity: 0.76;
+  padding: 0;
+  transition: color 0.3s var(--ease), opacity 0.3s var(--ease);
+}
+.adin-navlinks .elementor-icon-list-item a:hover .elementor-icon-list-text { color: var(--turquoise); opacity: 1; }
+
+/* ==========================================================================
+   7. Hero
+   ========================================================================== */
+/* Scroll-linked hero: a tall section with a pinned (sticky) stage inside it.
+   The stage holds an editable image widget plus three editable text beats that
+   the theme script fades in and out as the visitor scrolls. */
+.elementor-section.adin-hero {
+  position: relative;
+  display: block;
+  height: 320svh;
+  padding: 0;
+  background: var(--navy-ink);
+  color: var(--white);
+  isolation: isolate;
+}
+
+/* The stage can only stay pinned while its ancestors span the whole tall
+   section, so the wrapper chain gets the hero's full height. */
+.elementor-section.adin-hero > .elementor-container,
+.elementor-section.adin-hero > .elementor-container > .elementor-column,
+.elementor-section.adin-hero > .elementor-container > .elementor-column > .elementor-widget-wrap {
+  height: 100%;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  margin: 0;
+}
+
+.adin-hero-stage.elementor-inner-section {
+  position: sticky;
+  top: 0;
+  display: block;
+  height: 100svh;
+  min-height: clamp(600px, 92svh, 980px);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.adin-hero-stage > .elementor-container {
+  position: relative;
+  height: 100%;
+  max-width: none;
+  padding: 0;
+  margin: 0;
+}
+.adin-hero-stage > .elementor-container > .elementor-column,
+.adin-hero-stage > .elementor-container > .elementor-column > .elementor-widget-wrap {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  padding: 0;
+}
+.adin-hero-media .elementor-widget-container { height: 100%; }
+
+/* Editable background artwork (two classes so Elementor's own
+   `.elementor-widget { position: relative }` cannot win) */
+.adin-hero-stage .adin-hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  margin: 0;
+  transform: scale(calc(1 + var(--hero-p, 0) * 0.07));
+  will-change: transform;
+}
+.adin-hero-stage .adin-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Scrim + scroll progress */
+.adin-hero-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(to left,
+      rgba(6, 22, 52, 0.97) 0%,
+      rgba(6, 22, 52, 0.93) 24%,
+      rgba(6, 22, 52, 0.62) 46%,
+      rgba(6, 22, 52, 0.12) 74%,
+      rgba(6, 22, 52, 0) 100%),
+    linear-gradient(to top,
+      #061634 0%,
+      rgba(6, 22, 52, 0.55) 18%,
+      rgba(6, 22, 52, 0) 48%);
+}
+
+.adin-hero-stage::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 3;
+  height: 3px;
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+  width: calc(var(--hero-p, 0) * 100%);
+  background: linear-gradient(90deg, var(--turquoise), var(--turquoise-soft));
+}
+
+/* Beats */
+.elementor-section.adin-hero-beat {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding: calc(var(--header-h) + 1.25rem) 0 0;
+  background: transparent;
+  opacity: 0;
+  pointer-events: none;
+  will-change: opacity, transform;
+}
+.elementor-section.adin-hero-beat--1 { opacity: 1; pointer-events: auto; }
+.elementor-section.adin-hero-beat > .elementor-container {
+  max-width: var(--shell);
+  padding-inline: var(--pad);
+  width: 100%;
+}
+
+.adin-hero .elementor-container { position: relative; z-index: 1; width: 100%; }
+
+.adin-hero-statement .elementor-heading-title {
+  font-family: var(--font);
+  max-width: 24ch;
+  font-size: clamp(1.5rem, 3.1vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.58;
+  color: var(--white);
+}
+
+.adin-hero-stage .adin-hero-hint {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  margin: 0;
+  width: auto;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.55);
+  translate: -50% 0;
+  opacity: calc(1 - var(--hero-p, 0) * 9);
+  pointer-events: none;
+}
+.adin-hero-hint::after {
+  content: "";
+  width: 1px;
+  height: 34px;
+  background: linear-gradient(var(--turquoise), transparent);
+}
+.adin-hero-hint .elementor-widget-container p { margin: 0; }
+.adin-hero-beat .adin-linkbtn { margin-top: clamp(1.5rem, 3vh, 2rem); }
+
+.adin-eyebrow .elementor-heading-title {
+  font-family: var(--font);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--turquoise);
+  margin: 0 0 1rem;
+  line-height: 1.8;
+}
+
+.adin-hero-title .elementor-heading-title {
+  font-family: var(--font);
+  font-weight: 800;
+  font-size: clamp(1.6rem, 2.9vw, 2.45rem);
+  line-height: 1.62;
+  color: var(--white);
+  margin: 0;
+}
+
+.adin-hero-title .accent,
+.adin-accent { color: var(--turquoise); }
+
+.adin-sub .elementor-widget-container p {
+  margin-top: 1.25rem;
+  max-width: 44ch;
+  font-size: 1rem;
+  line-height: 1.95;
+  color: var(--muted-strong);
+}
+
+.adin-hero-actions { margin-top: clamp(1.75rem, 3vh, 2.5rem); }
+.adin-hero-actions .elementor-container { gap: 0.75rem; flex-wrap: wrap; }
+
+.adin-facts .elementor-icon-list-items { display: flex; flex-wrap: wrap; gap: 0.5rem 2.25rem; }
+.adin-facts .elementor-icon-list-text { color: var(--muted); font-size: 0.9375rem; padding: 0; }
+.adin-facts .elementor-icon-list-text strong { color: var(--white); font-weight: 700; }
+
+/* ==========================================================================
+   8. Keyword strip
+   ========================================================================== */
+.elementor-section.adin-strip {
+  overflow: hidden;
+  padding-block: 1.1rem;
+  background: var(--navy);
+  border-block: 1px solid var(--line-turq);
+}
+.adin-strip-text .elementor-widget-container p {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.7);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ==========================================================================
+   9. Cards & content blocks
+   ========================================================================== */
+.adin-card {
+  height: 100%;
+  padding: clamp(1.5rem, 2.4vw, 2.2rem);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--line-soft);
+  border-radius: 18px;
+}
+
+.adin-num .elementor-heading-title {
+  font-family: var(--font);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--turquoise);
+  margin: 0 0 0.75rem;
+}
+
+.adin-card-title .elementor-heading-title {
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.7;
+  color: var(--white);
+  margin: 0 0 0.6rem;
+}
+
+.adin-card-text .elementor-widget-container p {
+  font-size: 0.9375rem;
+  line-height: 1.95;
+  color: var(--muted);
+}
+
+.adin-lead .elementor-widget-container p {
+  font-size: 1.0625rem;
+  line-height: 1.95;
+  color: var(--text);
+}
+.adin-lead .elementor-widget-container p + p { margin-top: 1rem; }
+
+.adin-portrait img,
+.adin-media img { border-radius: 18px; width: 100%; object-fit: cover; }
+
+.adin-stats .elementor-icon-list-items { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; }
+.adin-stats .elementor-icon-list-text { color: var(--muted); font-size: 0.9375rem; padding: 0; }
+
+.adin-tags .elementor-icon-list-items { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.adin-tags .elementor-icon-list-text {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--line-turq);
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  color: var(--turquoise-soft);
+}
+
+/* Services */
+.elementor-section.adin-service {
+  border-top: 1px solid var(--line-turq);
+  padding-block: clamp(2rem, 4vw, 3rem);
+}
+.elementor-section.adin-service--first { border-top: 0; }
+
+.adin-method-cards .elementor-widget:not(:last-child) { margin-bottom: 1rem; }
+
+/* Method */
+.elementor-section.adin-method {
+  background:
+    radial-gradient(700px 400px at 15% 10%, rgba(27, 199, 200, 0.12), transparent 60%),
+    linear-gradient(180deg, #04102A 0%, #061634 100%);
+  color: var(--white);
+}
+.adin-diagram svg { width: 100%; max-width: 340px; height: auto; }
+.adin-diagram .ring { fill: none; stroke: var(--line-turq); }
+.adin-diagram .ring--inner { stroke: rgba(27, 199, 200, 0.5); }
+.adin-diagram .spoke { stroke: rgba(27, 199, 200, 0.45); }
+.adin-diagram .node { fill: var(--turquoise); }
+.adin-diagram .node-label { fill: var(--muted-strong); font-family: var(--font); font-size: 15px; }
+.adin-diagram .centre { fill: var(--white); font-family: var(--font); font-size: 20px; font-weight: 700; }
+
+/* Journal */
+.adin-meta .elementor-widget-container p {
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: var(--turquoise);
+}
+
+/* Testimonials */
+.adin-quote .elementor-testimonial-content {
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 2;
+  color: var(--text);
+  padding: 0 0 1.5rem;
+  margin: 0;
+}
+.adin-quote .elementor-testimonial-content::before { display: none; }
+.adin-quote .elementor-testimonial-name { color: var(--white); font-weight: 700; font-size: 0.9375rem; }
+.adin-quote .elementor-testimonial-job { color: var(--muted); font-size: 0.8125rem; }
+.adin-quote .elementor-testimonial-image img { border-radius: 50%; width: 48px; height: 48px; object-fit: cover; }
+
+/* ==========================================================================
+   10. CTA
+   ========================================================================== */
+.elementor-section.adin-cta {
+  position: relative;
+  padding-block: clamp(4rem, 9vw, 7.5rem);
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--white);
+}
+.adin-cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: url("assets/images/cta-architecture.webp") center / cover no-repeat;
+}
+.adin-cta::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(to left, rgba(4, 16, 42, 0.95) 0%, rgba(4, 16, 42, 0.82) 48%, rgba(4, 16, 42, 0.55) 100%);
+}
+.adin-cta-title .elementor-heading-title {
+  font-family: var(--font);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+  line-height: 1.6;
+  color: var(--white);
+  margin: 0 0 1rem;
+}
+.adin-cta-text .elementor-widget-container p {
+  max-width: 46ch;
+  font-size: 1rem;
+  line-height: 1.95;
+  color: var(--muted-strong);
+}
+.adin-cta-actions { margin-top: clamp(1.5rem, 3vw, 2.25rem); }
+.adin-cta-actions .elementor-container { gap: 1.25rem; align-items: center; flex-wrap: wrap; }
+.adin-cta-note .elementor-widget-container p {
+  margin-top: 1.25rem;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.adin-mail .elementor-widget-container p { color: var(--turquoise-soft); font-size: 0.9375rem; }
+
+/* ==========================================================================
+   11. Footer
+   ========================================================================== */
+.elementor-section.adin-footer {
+  padding-block: clamp(3rem, 6vw, 5rem) 2rem;
+  background: var(--navy-ink);
+  border-top: 1px solid var(--line-soft);
+}
+
+.adin-footer-heading .elementor-heading-title {
+  font-family: var(--font);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--white);
+  margin: 0 0 1rem;
+}
+
+.adin-footer-text .elementor-widget-container p {
+  font-size: 0.875rem;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+.adin-footer-links .elementor-icon-list-item { padding: 0; }
+.adin-footer-links .elementor-icon-list-items { display: grid; gap: 0.45rem; }
+.adin-footer-links .elementor-icon-list-text { padding: 0; font-size: 0.875rem; color: var(--muted); }
+.adin-footer-links .elementor-icon-list-item a:hover .elementor-icon-list-text { color: var(--turquoise-soft); }
+
+.adin-social .elementor-icon-list-items { display: flex; gap: 0.6rem; margin-top: 1rem; }
+.adin-social .elementor-icon-list-item a {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--white);
+  transition: border-color 0.3s var(--ease), color 0.3s var(--ease);
+}
+.adin-social .elementor-icon-list-item a:hover { border-color: var(--turquoise); color: var(--turquoise); }
+.adin-social .elementor-icon-list-text { display: none; }
+
+.adin-footer-bottom .elementor-widget-container p {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.adin-footer-bottom { margin-top: clamp(2rem, 4vw, 3rem); padding-top: 1.5rem; border-top: 1px solid var(--line-soft); }
+
+/* ==========================================================================
+   12. Minimal theme chrome for non-Elementor pages
+   ========================================================================== */
+.adin-theme-header {
+  border-bottom: 1px solid var(--line-soft);
+  background: rgba(6, 22, 52, 0.9);
+}
+.adin-theme-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  max-width: var(--shell);
+  margin-inline: auto;
+  padding: 1rem var(--pad);
+}
+.adin-theme-brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  color: var(--white);
+  font-weight: 600;
+  letter-spacing: 0.19em;
+  direction: ltr;
+}
+.adin-theme-brand span { font-size: 0.6875rem; letter-spacing: 0.205em; }
+.adin-theme-nav ul { display: flex; flex-wrap: wrap; gap: 1rem; font-size: 0.9rem; }
+.adin-theme-nav a { color: var(--white); opacity: 0.8; }
+.adin-theme-nav a:hover { color: var(--turquoise); opacity: 1; }
+
+.adin-theme-main { max-width: var(--shell); margin-inline: auto; padding: clamp(2.5rem, 5vw, 4rem) var(--pad); }
+.adin-theme-main h1,
+.adin-theme-main h2,
+.adin-theme-main h3 { color: var(--white); line-height: 1.6; }
+.adin-theme-main a { color: var(--turquoise); }
+
+/* ==========================================================================
+   13. Responsive
+   ========================================================================== */
+@media (max-width: 1180px) {
+  .adin-navlinks .elementor-icon-list-items { gap: 0.3rem 0.75rem; }
+  .adin-navlinks .elementor-icon-list-text { font-size: 0.82rem; }
+}
+
+@media (max-width: 980px) {
+  .adin-navlinks { display: none; }
+  .adin-hero-stage.elementor-inner-section { min-height: clamp(560px, 88svh, 820px); }
+}
+
+@media (max-width: 720px) {
+  body { font-size: 1rem; }
+  .elementor-section.adin-nav { inset: 12px 0 auto 0; }
+  .adin-nav > .elementor-container { min-height: 58px; border-radius: 16px; }
+  .adin-brand-name .elementor-heading-title { font-size: 0.9375rem; }
+  .elementor-section.adin-hero { height: 280svh; }
+  .elementor-section.adin-hero-beat { padding-top: calc(var(--header-h) + 0.75rem); }
+  .adin-hero-actions .elementor-column { width: 100% !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation: none !important; transition: none !important; }
+  .elementor-section.adin-hero { height: auto; }
+  .adin-hero-stage.elementor-inner-section {
+    position: relative;
+    height: auto;
+    min-height: clamp(600px, 92svh, 980px);
+  }
+  .elementor-section.adin-hero-beat { position: relative; opacity: 1; pointer-events: auto; }
+  .elementor-section.adin-hero-beat:not(.adin-hero-beat--1) { display: none; }
+  .adin-hero-hint,
+  .adin-hero-stage::after { display: none; }
+}
+
+/* ==========================================================================
+   13. Brand values that must win over Elementor's kit defaults
+   Elementor prints its kit CSS (global colours and typography) after this
+   sheet, so the surfaces where the brand is non-negotiable — hero, navigation
+   and buttons — are re-asserted with one extra level of specificity.
+   ========================================================================== */
+.elementor-page .adin-btn .elementor-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0 1.7rem;
+  border-radius: 999px;
+  background: var(--turquoise);
+  color: var(--turquoise-ink);
+  font-family: var(--font);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  box-shadow: 0 16px 34px -18px rgba(27, 199, 200, 0.75);
+}
+.elementor-page .adin-btn .elementor-button:hover {
+  background: var(--turquoise-soft);
+  color: var(--turquoise-ink);
+}
+.elementor-page .adin-btn--ghost .elementor-button {
+  background: transparent;
+  color: var(--white);
+  box-shadow: none;
+  padding-inline: 0.35rem;
+}
+.elementor-page .adin-linkbtn .elementor-button {
+  background: transparent;
+  color: var(--turquoise);
+  border-radius: 0;
+  border-bottom: 1px solid currentColor;
+  padding: 0 0 0.35rem;
+  min-height: 0;
+  box-shadow: none;
+}
+.elementor-page .adin-hero-title .elementor-heading-title {
+  font-family: var(--font);
+  font-weight: 800;
+  font-size: clamp(1.6rem, 2.9vw, 2.45rem);
+  line-height: 1.62;
+  color: var(--white);
+}
+.elementor-page .adin-hero-statement .elementor-heading-title {
+  max-width: 24ch;
+  font-family: var(--font);
+  font-weight: 800;
+  font-size: clamp(1.5rem, 3.1vw, 2.5rem);
+  line-height: 1.58;
+  color: var(--white);
+}
+.elementor-page .adin-eyebrow .elementor-heading-title {
+  font-family: var(--font);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--turquoise);
+  margin: 0 0 1rem;
+}
+.elementor-page .adin-sub .elementor-widget-container p {
+  font-size: 1rem;
+  line-height: 1.95;
+  color: var(--muted-strong);
+}
+.elementor-page .adin-brand-name .elementor-heading-title,
+.elementor-page .adin-brand-suffix .elementor-heading-title {
+  font-family: var(--font);
+  color: var(--white);
+}
+.elementor-page .adin-navlinks .elementor-icon-list-text {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--white);
+  opacity: 0.76;
+}
+.elementor-page .adin-facts .elementor-icon-list-text {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}

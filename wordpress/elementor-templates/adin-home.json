@@ -1,0 +1,3256 @@
+{
+ "content": [
+  {
+   "id": "af09f3f",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "gap": "no",
+    "css_classes": "adin-nav"
+   },
+   "elements": [
+    {
+     "id": "a599e12",
+     "elType": "column",
+     "settings": {
+      "_column_size": 30,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "23d5392",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no",
+        "css_classes": "adin-brand"
+       },
+       "elements": [
+        {
+         "id": "b42de4d",
+         "elType": "column",
+         "settings": {
+          "_column_size": 40,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "4159892",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "url": "/wp-content/themes/adin-elementor/assets/brand-mark.svg",
+             "id": "",
+             "alt": "نشان آدین برندینگ",
+             "source": "library",
+             "size": ""
+            },
+            "image_size": "full",
+            "_css_classes": "adin-brand-mark"
+           },
+           "elements": [],
+           "widgetType": "image"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "9988a8d",
+         "elType": "column",
+         "settings": {
+          "_column_size": 60,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "958e4c1",
+           "elType": "widget",
+           "settings": {
+            "title": "ADIN",
+            "header_size": "div",
+            "align": "left",
+            "_css_classes": "adin-brand-name"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "ce1e0e5",
+           "elType": "widget",
+           "settings": {
+            "title": "BRANDING",
+            "header_size": "div",
+            "align": "left",
+            "_css_classes": "adin-brand-suffix"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "45a3f69",
+     "elType": "column",
+     "settings": {
+      "_column_size": 45,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "fdb8050",
+       "elType": "widget",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "0fd320",
+          "text": "خانه",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#top",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "cf47dc",
+          "text": "درباره من",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#about",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "f96251",
+          "text": "توسعه فردی",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#personal-development",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "5a6966",
+          "text": "خودآگاهی",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#self-awareness",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "504a6a",
+          "text": "برندسازی",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#branding",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "cdfa5b",
+          "text": "رشد کسب‌وکار",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#business-growth",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "712f14",
+          "text": "مقالات",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#journal",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "b2e141",
+          "text": "تماس",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#contact",
+           "is_external": "",
+           "nofollow": ""
+          }
+         }
+        ],
+        "view": "inline",
+        "space_between": {
+         "unit": "px",
+         "size": 18
+        },
+        "_css_classes": "adin-navlinks"
+       },
+       "elements": [],
+       "widgetType": "icon-list"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "295ad92",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "0413fc9",
+       "elType": "widget",
+       "settings": {
+        "text": "شروع مسیر",
+        "link": {
+         "url": "#contact",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "align": "right",
+        "size": "sm",
+        "_css_classes": "adin-btn"
+       },
+       "elements": [],
+       "widgetType": "button"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "4687f17",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "gap": "no",
+    "css_classes": "adin-hero",
+    "_element_id": "top"
+   },
+   "elements": [
+    {
+     "id": "0e880d6",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "4b75e20",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no",
+        "css_classes": "adin-hero-stage"
+       },
+       "elements": [
+        {
+         "id": "b6a9cda",
+         "elType": "column",
+         "settings": {
+          "_column_size": 100,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "c048f77",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "url": "/wp-content/themes/adin-elementor/assets/hero-scene.svg",
+             "id": "",
+             "alt": "تصویر انتزاعی هیرو — آدین برندینگ",
+             "source": "library",
+             "size": ""
+            },
+            "image_size": "full",
+            "_css_classes": "adin-hero-media"
+           },
+           "elements": [],
+           "widgetType": "image"
+          },
+          {
+           "id": "ca6cc9a",
+           "elType": "section",
+           "settings": {
+            "layout": "boxed",
+            "gap": "no",
+            "css_classes": "adin-hero-beat adin-hero-beat--1"
+           },
+           "elements": [
+            {
+             "id": "937a84a",
+             "elType": "column",
+             "settings": {
+              "_column_size": 60,
+              "_inline_size": null
+             },
+             "elements": [
+              {
+               "id": "37794e5",
+               "elType": "widget",
+               "settings": {
+                "title": "توسعه فردی · برندسازی · رهبری",
+                "header_size": "h6",
+                "align": "right",
+                "_css_classes": "adin-eyebrow"
+               },
+               "elements": [],
+               "widgetType": "heading"
+              },
+              {
+               "id": "0b2e557",
+               "elType": "widget",
+               "settings": {
+                "title": "توانایی‌هایت را کشف کن.<br><span class=\"accent\">هویتت</span> را بساز.<br>آینده‌ات را دگرگون کن.",
+                "header_size": "h1",
+                "align": "right",
+                "_css_classes": "adin-hero-title"
+               },
+               "elements": [],
+               "widgetType": "heading"
+              },
+              {
+               "id": "5e3ce25",
+               "elType": "widget",
+               "settings": {
+                "editor": "توانمندسازی افراد و کسب‌وکارها از مسیر خودآگاهی، برندسازی شخصی و رشد استراتژیک.",
+                "align": "right",
+                "_css_classes": "adin-sub"
+               },
+               "elements": [],
+               "widgetType": "text-editor"
+              },
+              {
+               "id": "f12c26c",
+               "elType": "section",
+               "settings": {
+                "layout": "boxed",
+                "gap": "no",
+                "css_classes": "adin-hero-actions"
+               },
+               "elements": [
+                {
+                 "id": "8efd202",
+                 "elType": "column",
+                 "settings": {
+                  "_column_size": 30,
+                  "_inline_size": null
+                 },
+                 "elements": [
+                  {
+                   "id": "38e6f96",
+                   "elType": "widget",
+                   "settings": {
+                    "text": "بیشتر بدانید",
+                    "link": {
+                     "url": "#about",
+                     "is_external": "",
+                     "nofollow": "",
+                     "custom_attributes": ""
+                    },
+                    "align": "right",
+                    "size": "md",
+                    "_css_classes": "adin-btn"
+                   },
+                   "elements": [],
+                   "widgetType": "button"
+                  }
+                 ],
+                 "isInner": true
+                },
+                {
+                 "id": "0fa3adb",
+                 "elType": "column",
+                 "settings": {
+                  "_column_size": 30,
+                  "_inline_size": null
+                 },
+                 "elements": [
+                  {
+                   "id": "683abf1",
+                   "elType": "widget",
+                   "settings": {
+                    "text": "مشاهده خدمات",
+                    "link": {
+                     "url": "#services",
+                     "is_external": "",
+                     "nofollow": "",
+                     "custom_attributes": ""
+                    },
+                    "align": "right",
+                    "size": "md",
+                    "_css_classes": "adin-btn adin-btn--ghost"
+                   },
+                   "elements": [],
+                   "widgetType": "button"
+                  }
+                 ],
+                 "isInner": true
+                }
+               ],
+               "isInner": true
+              },
+              {
+               "id": "2450f9f",
+               "elType": "widget",
+               "settings": {
+                "icon_list": [
+                 {
+                  "_id": "fe57b5",
+                  "text": "۱۲ سال تجربه",
+                  "selected_icon": {
+                   "value": "",
+                   "library": ""
+                  },
+                  "link": {
+                   "url": "",
+                   "is_external": "",
+                   "nofollow": ""
+                  }
+                 },
+                 {
+                  "_id": "ffbc2b",
+                  "text": "۲۴۰+ همراه همراهی‌شده",
+                  "selected_icon": {
+                   "value": "",
+                   "library": ""
+                  },
+                  "link": {
+                   "url": "",
+                   "is_external": "",
+                   "nofollow": ""
+                  }
+                 },
+                 {
+                  "_id": "73052c",
+                  "text": "۱۸ کشور",
+                  "selected_icon": {
+                   "value": "",
+                   "library": ""
+                  },
+                  "link": {
+                   "url": "",
+                   "is_external": "",
+                   "nofollow": ""
+                  }
+                 }
+                ],
+                "view": "inline",
+                "space_between": {
+                 "unit": "px",
+                 "size": 34
+                },
+                "_css_classes": "adin-facts"
+               },
+               "elements": [],
+               "widgetType": "icon-list"
+              }
+             ],
+             "isInner": false
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "fd66192",
+           "elType": "section",
+           "settings": {
+            "layout": "boxed",
+            "gap": "no",
+            "css_classes": "adin-hero-beat adin-hero-beat--2"
+           },
+           "elements": [
+            {
+             "id": "51b2b5a",
+             "elType": "column",
+             "settings": {
+              "_column_size": 60,
+              "_inline_size": null
+             },
+             "elements": [
+              {
+               "id": "4b9c832",
+               "elType": "widget",
+               "settings": {
+                "title": "۰۲ — خودآگاهی",
+                "header_size": "h6",
+                "align": "right",
+                "_css_classes": "adin-eyebrow"
+               },
+               "elements": [],
+               "widgetType": "heading"
+              },
+              {
+               "id": "7f60534",
+               "elType": "widget",
+               "settings": {
+                "title": "الگوهایت را پیش از آن‌که <span class=\"accent\">به جای تو تصمیم بگیرند</span> بشناس.",
+                "header_size": "h2",
+                "align": "right",
+                "_css_classes": "adin-hero-statement"
+               },
+               "elements": [],
+               "widgetType": "heading"
+              },
+              {
+               "id": "abcc199",
+               "elType": "widget",
+               "settings": {
+                "text": "بیشتر بخوانید",
+                "link": {
+                 "url": "#self-awareness",
+                 "is_external": "",
+                 "nofollow": "",
+                 "custom_attributes": ""
+                },
+                "align": "right",
+                "size": "md",
+                "_css_classes": "adin-linkbtn"
+               },
+               "elements": [],
+               "widgetType": "button"
+              }
+             ],
+             "isInner": false
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "6ed0243",
+           "elType": "section",
+           "settings": {
+            "layout": "boxed",
+            "gap": "no",
+            "css_classes": "adin-hero-beat adin-hero-beat--3"
+           },
+           "elements": [
+            {
+             "id": "5176fed",
+             "elType": "column",
+             "settings": {
+              "_column_size": 60,
+              "_inline_size": null
+             },
+             "elements": [
+              {
+               "id": "55baa7e",
+               "elType": "widget",
+               "settings": {
+                "title": "۰۳ — برندسازی شخصی",
+                "header_size": "h6",
+                "align": "right",
+                "_css_classes": "adin-eyebrow"
+               },
+               "elements": [],
+               "widgetType": "heading"
+              },
+              {
+               "id": "56fb632",
+               "elType": "widget",
+               "settings": {
+                "title": "به دلایل درست شناخته شو؛ <span class=\"accent\">جایگاه، لحن و هویت بصری</span> در یک حضور منسجم.",
+                "header_size": "h2",
+                "align": "right",
+                "_css_classes": "adin-hero-statement"
+               },
+               "elements": [],
+               "widgetType": "heading"
+              },
+              {
+               "id": "8740870",
+               "elType": "widget",
+               "settings": {
+                "text": "از اینجا شروع کن",
+                "link": {
+                 "url": "#branding",
+                 "is_external": "",
+                 "nofollow": "",
+                 "custom_attributes": ""
+                },
+                "align": "right",
+                "size": "md",
+                "_css_classes": "adin-linkbtn"
+               },
+               "elements": [],
+               "widgetType": "button"
+              }
+             ],
+             "isInner": false
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "30a6554",
+           "elType": "widget",
+           "settings": {
+            "editor": "اسکرول کنید",
+            "align": "right",
+            "_css_classes": "adin-hero-hint"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "912ed44",
+   "elType": "section",
+   "settings": {
+    "layout": "full_width",
+    "gap": "no",
+    "css_classes": "adin-strip"
+   },
+   "elements": [
+    {
+     "id": "478a311",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "30e4741",
+       "elType": "widget",
+       "settings": {
+        "editor": "خودآگاهی · برندسازی شخصی · رهبری · هویت · استراتژی · رشد",
+        "align": "right",
+        "_css_classes": "adin-strip-text"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "88a4c68",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "gap": "no",
+    "css_classes": "adin-sec",
+    "_element_id": "about"
+   },
+   "elements": [
+    {
+     "id": "13d8421",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null,
+      "css_classes": "adin-head"
+     },
+     "elements": [
+      {
+       "id": "006795f",
+       "elType": "widget",
+       "settings": {
+        "editor": "۰۱ — درباره من",
+        "align": "right",
+        "_css_classes": "adin-label"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "f56ef57",
+       "elType": "widget",
+       "settings": {
+        "title": "به افراد اندیشمند کمک می‌کنم تا به شکلی یگانه و فراموش‌نشدنی، <span class=\"accent\">خودِ واقعی‌شان</span> باشند.",
+        "header_size": "h2",
+        "align": "right",
+        "_css_classes": "adin-title"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "04403d5",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "1035d21",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no"
+       },
+       "elements": [
+        {
+         "id": "41f00bf",
+         "elType": "column",
+         "settings": {
+          "_column_size": 45,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "02e97b7",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "url": "/wp-content/themes/adin-elementor/assets/images/about-portrait.webp",
+             "id": "",
+             "alt": "پرتره آدین، بنیان‌گذار آدین برندینگ، در نور طبیعی",
+             "source": "library",
+             "size": ""
+            },
+            "image_size": "full",
+            "_css_classes": "adin-portrait"
+           },
+           "elements": [],
+           "widgetType": "image"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "64350c9",
+         "elType": "column",
+         "settings": {
+          "_column_size": 55,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "e451034",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>دوازده سال است که با بنیان‌گذاران، مدیران و متخصصان مستقل کار می‌کنم؛ درست در لحظه‌ای که هویت‌شان با جاه‌طلبی‌هایشان هم‌خوانی ندارد.</p><p>تمرین من جایی میان توسعه فردی و واقعیت کسب‌وکار می‌نشیند. اینجا رزومه را تزئین نمی‌کنیم و برای یک ارائه تمرین نمی‌کنیم؛ بررسی می‌کنیم که چگونه فکر می‌کنی، چه چیزی برایت ارزشمند است و چگونه دیده می‌شوی. سپس حضوری می‌سازیم که در جلسه هیئت‌مدیره، در مذاکره و در یک صبح آرام، پایدار بماند.</p><p>این مسیر دقیق، محرمانه و بدون شتاب است؛ برای کسانی که ترجیح می‌دهند دقیق فهمیده شوند تا اینکه به‌طور کلی تحسین شوند.</p>",
+            "align": "right",
+            "_css_classes": "adin-lead"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "747bdb1",
+           "elType": "widget",
+           "settings": {
+            "icon_list": [
+             {
+              "_id": "7c1fee",
+              "text": "۱۲ سال تجربه",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "_id": "68b627",
+              "text": "۲۴۰+ همراه همراهی‌شده",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "_id": "59bb23",
+              "text": "۹۶٪ نرخ بازگشت",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "_id": "8f2643",
+              "text": "۱۸ کشور",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "view": "inline",
+            "space_between": {
+             "unit": "px",
+             "size": 28
+            },
+            "_css_classes": "adin-stats"
+           },
+           "elements": [],
+           "widgetType": "icon-list"
+          },
+          {
+           "id": "e8b1015",
+           "elType": "widget",
+           "settings": {
+            "text": "رزرو جلسه آشنایی",
+            "link": {
+             "url": "#contact",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "right",
+            "size": "md",
+            "_css_classes": "adin-linkbtn"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "128c3ab",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "gap": "no",
+    "css_classes": "adin-sec adin-sec--tint"
+   },
+   "elements": [
+    {
+     "id": "e71d23f",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null,
+      "css_classes": "adin-head"
+     },
+     "elements": [
+      {
+       "id": "62754ea",
+       "elType": "widget",
+       "settings": {
+        "editor": "۰۲ — فلسفه",
+        "align": "right",
+        "_css_classes": "adin-label"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "aa42dbc",
+       "elType": "widget",
+       "settings": {
+        "title": "سه اصلی که پشتوانه هر همکاری است.",
+        "header_size": "h2",
+        "align": "right",
+        "_css_classes": "adin-title"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "6b40880",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "7e7111a",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no"
+       },
+       "elements": [
+        {
+         "id": "49e6e01",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "9ff3f77",
+           "elType": "widget",
+           "settings": {
+            "title": "۰۱",
+            "header_size": "div",
+            "align": "right",
+            "_css_classes": "adin-num"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "5099267",
+           "elType": "widget",
+           "settings": {
+            "title": "شفافیت پیش از استراتژی",
+            "header_size": "h3",
+            "align": "right",
+            "_css_classes": "adin-card-title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "23bd230",
+           "elType": "widget",
+           "settings": {
+            "editor": "جاه‌طلبی بدون تعریف، تنها هیاهوست. نخست نام می‌بریم که چه چیزی واقعاً اهمیت دارد، سپس برنامه‌ای می‌سازیم که در خدمت آن باشد؛ نه برعکس.",
+            "align": "right",
+            "_css_classes": "adin-card-text"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "4c0a5c7",
+           "elType": "widget",
+           "settings": {
+            "text": "چگونه کار می‌کنیم",
+            "link": {
+             "url": "#services",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "right",
+            "size": "md",
+            "_css_classes": "adin-linkbtn"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "007da8e",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "6bad344",
+           "elType": "widget",
+           "settings": {
+            "title": "۰۲",
+            "header_size": "div",
+            "align": "right",
+            "_css_classes": "adin-num"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "8d2138a",
+           "elType": "widget",
+           "settings": {
+            "title": "هویت پیش از نفوذ",
+            "header_size": "h3",
+            "align": "right",
+            "_css_classes": "adin-card-title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "2f16e5d",
+           "elType": "widget",
+           "settings": {
+            "editor": "حضوری که بر پایه نمایش بنا شده باشد، تاریخ انقضا دارد؛ اما حضوری که بر خودشناسی استوار است، در هر نقش، هر اتاق و هر فصل از مسیر شغلی انباشته می‌شود.",
+            "align": "right",
+            "_css_classes": "adin-card-text"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "ca3f53a",
+           "elType": "widget",
+           "settings": {
+            "text": "چگونه کار می‌کنیم",
+            "link": {
+             "url": "#services",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "right",
+            "size": "md",
+            "_css_classes": "adin-linkbtn"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "39e1cd0",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "85de0a0",
+           "elType": "widget",
+           "settings": {
+            "title": "۰۳",
+            "header_size": "div",
+            "align": "right",
+            "_css_classes": "adin-num"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "456f43f",
+           "elType": "widget",
+           "settings": {
+            "title": "حرکت پیش از کمال",
+            "header_size": "h3",
+            "align": "right",
+            "_css_classes": "adin-card-title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "406720b",
+           "elType": "widget",
+           "settings": {
+            "editor": "گام‌های کوچک و سنجیده از برنامه بی‌نقصی که هرگز اجرا نمی‌شود پیشی می‌گیرند. ما برای پیشرفتی طراحی می‌کنیم که در همان ماه اول حس شود.",
+            "align": "right",
+            "_css_classes": "adin-card-text"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "7482895",
+           "elType": "widget",
+           "settings": {
+            "text": "چگونه کار می‌کنیم",
+            "link": {
+             "url": "#services",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "right",
+            "size": "md",
+            "_css_classes": "adin-linkbtn"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "85d0499",
+         "elType": "column",
+         "settings": {
+          "_column_size": 34,
+          "_inline_size": null
+         },
+         "elements": [],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "208f1d5",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "gap": "no",
+    "css_classes": "adin-sec",
+    "_element_id": "services"
+   },
+   "elements": [
+    {
+     "id": "2de7577",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null,
+      "css_classes": "adin-head"
+     },
+     "elements": [
+      {
+       "id": "964b079",
+       "elType": "widget",
+       "settings": {
+        "editor": "۰۳ — خدمات",
+        "align": "right",
+        "_css_classes": "adin-label"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "3baba12",
+       "elType": "widget",
+       "settings": {
+        "title": "چهار تخصص، در یک مسیر یکپارچه.",
+        "header_size": "h2",
+        "align": "right",
+        "_css_classes": "adin-title"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "e836c10",
+       "elType": "widget",
+       "settings": {
+        "editor": "بیشتر افراد برای یکی از این‌ها می‌آیند و با هر چهار موردِ درهم‌تنیده می‌روند. از هر جا که هستی شروع کن.",
+        "align": "right",
+        "_css_classes": "adin-intro"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "ffa3ffe",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "342efe6",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no",
+        "css_classes": "adin-service adin-service--first",
+        "_element_id": "personal-development"
+       },
+       "elements": [
+        {
+         "id": "d35a7e9",
+         "elType": "column",
+         "settings": {
+          "_column_size": 55,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "96821c3",
+           "elType": "widget",
+           "settings": {
+            "title": "۰۱",
+            "header_size": "div",
+            "align": "right",
+            "_css_classes": "adin-num"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "f3e890d",
+           "elType": "widget",
+           "settings": {
+            "title": "توسعه فردی",
+            "header_size": "h3",
+            "align": "right",
+            "_css_classes": "adin-card-title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "1c190ae",
+           "elType": "widget",
+           "settings": {
+            "editor": "نیت را به یک تمرین تکرارپذیر تبدیل کن. عادت‌ها، تمرکز و تصمیم‌گیری‌هایی را بازمی‌سازیم که تو را از دل تغییر عبور می‌دهند؛ نه فقط انگیزه‌ای که آن را آغاز می‌کند.",
+            "align": "right",
+            "_css_classes": "adin-card-text"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "c3b6646",
+           "elType": "widget",
+           "settings": {
+            "icon_list": [
+             {
+              "_id": "ad0f8c",
+              "text": "معماری ذهن",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "_id": "a44b75",
+              "text": "نظام عادت‌ها",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "_id": "cdcc5e",
+              "text": "عملکرد پایدار",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "view": "inline",
+            "space_between": {
+             "unit": "px",
+             "size": 8
+            },
+            "_css_classes": "adin-tags"
+           },
+           "elements": [],
+           "widgetType": "icon-list"
+          },
+          {
+           "id": "bd27555",
+           "elType": "widget",
+           "settings": {
+            "text": "از اینجا شروع کن",
+            "link": {
+             "url": "#contact",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "right",
+            "size": "md",
+            "_css_classes": "adin-linkbtn"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "8a9b8b9",
+         "elType": "column",
+         "settings": {
+          "_column_size": 45,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "cb02352",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "url": "/wp-content/themes/adin-elementor/assets/images/service-development.webp",
+             "id": "",
+             "alt": "دفتر یادداشت و خودکار روی میزی روشن در نور صبح",
+             "source": "library",
+             "size": ""
+            },
+            "image_size": "full",
+            "_css_classes": "adin-media"
+           },
+           "elements": [],
+           "widgetType": "image"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "552a4a7",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "c00b5f3",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no",
+        "css_classes": "adin-service",
+        "_element_id": "self-awareness"
+       },
+       "elements": [
+        {
+         "id": "6911bed",
+         "elType": "column",
+         "settings": {
+          "_column_size": 55,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "fede0ff",
+           "elType": "widget",
+           "settings": {
+            "title": "۰۲",
+            "header_size": "div",
+            "align": "right",
+            "_css_classes": "adin-num"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "170318e",
+           "elType": "widget",
+           "settings": {
+            "title": "خودآگاهی",
+            "header_size": "h3",
+            "align": "right",
+            "_css_classes": "adin-card-title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "34c89ed",
+           "elType": "widget",
+           "settings": {
+            "editor": "الگوهایت را پیش از آن‌که به جای تو تصمیم بگیرند بشناس. کاوشی ساختارمند در ارزش‌ها، نقاط قوت و نقاط کور؛ همان بنیادی که هر تصمیم مطمئن بر آن استوار است.",
+            "align": "right",
+            "_css_classes": "adin-card-text"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "a8856e0",
+           "elType": "widget",
+           "settings": {
+            "icon_list": [
+             {
+              "_id": "afb04e",
+              "text": "نقشه ارزش‌ها",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "_id": "c4b672",
+              "text": "سنجش نقاط قوت",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "_id": "06188b",
+              "text": "بازبینی نقاط کور",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "view": "inline",
+            "space_between": {
+             "unit": "px",
+             "size": 8
+            },
+            "_css_classes": "adin-tags"
+           },
+           "elements": [],
+           "widgetType": "icon-list"
+          },
+          {
+           "id": "6657085",
+           "elType": "widget",
+           "settings": {
+            "text": "از اینجا شروع کن",
+            "link": {
+             "url": "#contact",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "right",
+            "size": "md",
+            "_css_classes": "adin-linkbtn"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "cfdd010",
+         "elType": "column",
+         "settings": {
+          "_column_size": 45,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "6587bf2",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "url": "/wp-content/themes/adin-elementor/assets/images/service-awareness.webp",
+             "id": "",
+             "alt": "فضای نشیمنی آرام و خالی با نوری نرم",
+             "source": "library",
+             "size": ""
+            },
+            "image_size": "full",
+            "_css_classes": "adin-media"
+           },
+           "elements": [],
+           "widgetType": "image"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "f28ef27",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5a169eb",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no",
+        "css_classes": "adin-service",
+        "_element_id": "branding"
+       },
+       "elements": [
+        {
+         "id": "4adb90a",
+         "elType": "column",
+         "settings": {
+          "_column_size": 55,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "53739e2",
+           "elType": "widget",
+           "settings": {
+            "title": "۰۳",
+            "header_size": "div",
+            "align": "right",
+            "_css_classes": "adin-num"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "3fb982b",
+           "elType": "widget",
+           "settings": {
+            "title": "برندسازی شخصی",
+            "header_size": "h3",
+            "align": "right",
+            "_css_classes": "adin-card-title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "210c152",
+           "elType": "widget",
+           "settings": {
+            "editor": "به دلایل درست شناخته شو. جایگاه، لحن و هویت بصری در یک حضور منسجم هم‌تراز می‌شوند؛ در هر اتاق و روی هر کانال.",
+            "align": "right",
+            "_css_classes": "adin-card-text"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "c863d9b",
+           "elType": "widget",
+           "settings": {
+            "icon_list": [
+             {
+              "_id": "0f0b11",
+              "text": "جایگاه‌یابی",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "_id": "e086ee",
+              "text": "روایت و لحن",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "_id": "ea38d3",
+              "text": "هویت بصری",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "view": "inline",
+            "space_between": {
+             "unit": "px",
+             "size": 8
+            },
+            "_css_classes": "adin-tags"
+           },
+           "elements": [],
+           "widgetType": "icon-list"
+          },
+          {
+           "id": "a8c19a3",
+           "elType": "widget",
+           "settings": {
+            "text": "از اینجا شروع کن",
+            "link": {
+             "url": "#contact",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "right",
+            "size": "md",
+            "_css_classes": "adin-linkbtn"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "440872d",
+         "elType": "column",
+         "settings": {
+          "_column_size": 45,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "57fabe4",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "url": "/wp-content/themes/adin-elementor/assets/images/service-branding.webp",
+             "id": "",
+             "alt": "دفتری روشن و مینیمال با گیاهان و میزی بلند",
+             "source": "library",
+             "size": ""
+            },
+            "image_size": "full",
+            "_css_classes": "adin-media"
+           },
+           "elements": [],
+           "widgetType": "image"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "f37e457",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "ebd6a4f",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no",
+        "css_classes": "adin-service",
+        "_element_id": "business-growth"
+       },
+       "elements": [
+        {
+         "id": "f5a6e8e",
+         "elType": "column",
+         "settings": {
+          "_column_size": 55,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "b126499",
+           "elType": "widget",
+           "settings": {
+            "title": "۰۴",
+            "header_size": "div",
+            "align": "right",
+            "_css_classes": "adin-num"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "b20f2cb",
+           "elType": "widget",
+           "settings": {
+            "title": "توسعه کسب‌وکار",
+            "header_size": "h3",
+            "align": "right",
+            "_css_classes": "adin-card-title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "348a306",
+           "elType": "widget",
+           "settings": {
+            "editor": "رشدی که زیر فشار دوام می‌آورد. استراتژی، رهبری و ریتم عملیاتی برای بنیان‌گذاران و تیم‌هایی که می‌خواهند بیش از یک دوره دوام بیاورند.",
+            "align": "right",
+            "_css_classes": "adin-card-text"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "3ec1ba9",
+           "elType": "widget",
+           "settings": {
+            "icon_list": [
+             {
+              "_id": "9023e8",
+              "text": "استراتژی",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "_id": "7318ce",
+              "text": "رهبری",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "_id": "7e2187",
+              "text": "ریتم عملیاتی",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "link": {
+               "url": "",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "view": "inline",
+            "space_between": {
+             "unit": "px",
+             "size": 8
+            },
+            "_css_classes": "adin-tags"
+           },
+           "elements": [],
+           "widgetType": "icon-list"
+          },
+          {
+           "id": "e5ee64b",
+           "elType": "widget",
+           "settings": {
+            "text": "از اینجا شروع کن",
+            "link": {
+             "url": "#contact",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "right",
+            "size": "md",
+            "_css_classes": "adin-linkbtn"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "4a53d17",
+         "elType": "column",
+         "settings": {
+          "_column_size": 45,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "ccd621c",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "url": "/wp-content/themes/adin-elementor/assets/images/service-business.webp",
+             "id": "",
+             "alt": "تیم کوچکی از رهبران در حال گفت‌وگو گرد میزی",
+             "source": "library",
+             "size": ""
+            },
+            "image_size": "full",
+            "_css_classes": "adin-media"
+           },
+           "elements": [],
+           "widgetType": "image"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "2757ab1",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "gap": "no",
+    "css_classes": "adin-sec adin-method",
+    "_element_id": "method"
+   },
+   "elements": [
+    {
+     "id": "2262898",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null,
+      "css_classes": "adin-head"
+     },
+     "elements": [
+      {
+       "id": "bd6bc13",
+       "elType": "widget",
+       "settings": {
+        "editor": "۰۴ — روش کار",
+        "align": "right",
+        "_css_classes": "adin-label adin-label--light"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "fddbad3",
+       "elType": "widget",
+       "settings": {
+        "title": "چهار گام. یک خودِ منسجم.",
+        "header_size": "h2",
+        "align": "right",
+        "_css_classes": "adin-title"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "569b103",
+       "elType": "widget",
+       "settings": {
+        "editor": "چه روی یک گذار شغلی کار کنیم، چه روی حضور یک بنیان‌گذار یا جهت‌گیری یک تیم، ساختار یکی است.",
+        "align": "right",
+        "_css_classes": "adin-intro"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "2dfe4ff",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "3fb2f0e",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no"
+       },
+       "elements": [
+        {
+         "id": "d1091b7",
+         "elType": "column",
+         "settings": {
+          "_column_size": 30,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "b8b556d",
+           "elType": "widget",
+           "settings": {
+            "html": "<svg viewBox=\"0 0 360 360\" role=\"img\" aria-label=\"نمودار دایره‌ای که خودآگاهی، هویت، بیان و رشد را گرد یک مرکز به هم پیوند می‌دهد\"><circle class=\"ring ring--outer\" cx=\"180\" cy=\"180\" r=\"126\"/><circle class=\"ring ring--inner\" cx=\"180\" cy=\"180\" r=\"86\"/><line class=\"spoke\" x1=\"180\" y1=\"54\" x2=\"180\" y2=\"120\"/><line class=\"spoke\" x1=\"306\" y1=\"180\" x2=\"240\" y2=\"180\"/><line class=\"spoke\" x1=\"180\" y1=\"306\" x2=\"180\" y2=\"240\"/><line class=\"spoke\" x1=\"54\" y1=\"180\" x2=\"120\" y2=\"180\"/><circle class=\"node\" cx=\"180\" cy=\"54\" r=\"7\"/><circle class=\"node\" cx=\"306\" cy=\"180\" r=\"7\"/><circle class=\"node\" cx=\"180\" cy=\"306\" r=\"7\"/><circle class=\"node\" cx=\"54\" cy=\"180\" r=\"7\"/><text class=\"node-label\" x=\"180\" y=\"34\" text-anchor=\"middle\">خودآگاهی</text><text class=\"node-label\" x=\"306\" y=\"206\" text-anchor=\"middle\">هویت</text><text class=\"node-label\" x=\"180\" y=\"336\" text-anchor=\"middle\">بیان</text><text class=\"node-label\" x=\"54\" y=\"206\" text-anchor=\"middle\">رشد</text><text class=\"centre\" x=\"180\" y=\"187\" text-anchor=\"middle\">خود</text></svg>",
+            "_css_classes": "adin-diagram"
+           },
+           "elements": [],
+           "widgetType": "html"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "0f74cd3",
+         "elType": "column",
+         "settings": {
+          "_column_size": 40,
+          "_inline_size": null,
+          "css_classes": "adin-method-cards"
+         },
+         "elements": [
+          {
+           "id": "8869a92",
+           "elType": "widget",
+           "settings": {
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            },
+            "title_text": "شناخت",
+            "description_text": "بازبینی عمیق الگوها، جایگاه و برداشت دیگران؛ پیش از آن‌که هیچ توصیه‌ای داده شود.",
+            "title_size": "h3",
+            "position": "top",
+            "_css_classes": "adin-card"
+           },
+           "elements": [],
+           "widgetType": "icon-box"
+          },
+          {
+           "id": "a9994e4",
+           "elType": "widget",
+           "settings": {
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            },
+            "title_text": "تعریف",
+            "description_text": "یک جمله که هویتت را یک‌جا نگه می‌دارد و فیلتر هر تصمیم بعدی می‌شود.",
+            "title_size": "h3",
+            "position": "top",
+            "_css_classes": "adin-card"
+           },
+           "elements": [],
+           "widgetType": "icon-box"
+          },
+          {
+           "id": "fc7dad0",
+           "elType": "widget",
+           "settings": {
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            },
+            "title_text": "بیان",
+            "description_text": "لحن، تصویر و روایت در تمام سطوحی که نام تو را حمل می‌کنند یک‌دست می‌شود.",
+            "title_size": "h3",
+            "position": "top",
+            "_css_classes": "adin-card"
+           },
+           "elements": [],
+           "widgetType": "icon-box"
+          },
+          {
+           "id": "9a94cdd",
+           "elType": "widget",
+           "settings": {
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            },
+            "title_text": "تثبیت",
+            "description_text": "ریتمی از بازبینی و اصلاح که نمی‌گذارد رشد پس از نخستین موفقیت متوقف شود.",
+            "title_size": "h3",
+            "position": "top",
+            "_css_classes": "adin-card"
+           },
+           "elements": [],
+           "widgetType": "icon-box"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "19be54d",
+         "elType": "column",
+         "settings": {
+          "_column_size": 30,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "bf89a74",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "url": "/wp-content/themes/adin-elementor/assets/images/method-interior.webp",
+             "id": "",
+             "alt": "فضای داخلی آرام با سقف بلند، میزی کوتاه و نور نرم روز",
+             "source": "library",
+             "size": ""
+            },
+            "image_size": "full",
+            "_css_classes": "adin-media"
+           },
+           "elements": [],
+           "widgetType": "image"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "685e1d3",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "gap": "no",
+    "css_classes": "adin-sec",
+    "_element_id": "journal"
+   },
+   "elements": [
+    {
+     "id": "a3b1dfb",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null,
+      "css_classes": "adin-head"
+     },
+     "elements": [
+      {
+       "id": "77bd73e",
+       "elType": "widget",
+       "settings": {
+        "editor": "۰۵ — مقالات",
+        "align": "right",
+        "_css_classes": "adin-label"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "6921bd7",
+       "elType": "widget",
+       "settings": {
+        "title": "یادداشت‌هایی برای شدن.",
+        "header_size": "h2",
+        "align": "right",
+        "_css_classes": "adin-title"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "cff49f2",
+       "elType": "widget",
+       "settings": {
+        "editor": "جستارهایی که برای مراجعان نوشته و آرام منتشر می‌شوند. بدون فهرست‌های زرد، بدون میان‌بر.",
+        "align": "right",
+        "_css_classes": "adin-intro"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "1db01e5",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "680474d",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no"
+       },
+       "elements": [
+        {
+         "id": "48346ab",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "585206e",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "url": "/wp-content/themes/adin-elementor/assets/images/article-1.webp",
+             "id": "",
+             "alt": "دفتر یادداشت بسته، خودکار و فنجانی روی میز چوبی",
+             "source": "library",
+             "size": ""
+            },
+            "image_size": "full",
+            "_css_classes": "adin-media"
+           },
+           "elements": [],
+           "widgetType": "image"
+          },
+          {
+           "id": "f674ee8",
+           "elType": "widget",
+           "settings": {
+            "editor": "جستار · ۶ دقیقه مطالعه",
+            "align": "right",
+            "_css_classes": "adin-meta"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "0029456",
+           "elType": "widget",
+           "settings": {
+            "title": "کارِ آرامِ شدن",
+            "header_size": "h3",
+            "align": "right",
+            "_css_classes": "adin-card-title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "47fc694",
+           "elType": "widget",
+           "settings": {
+            "editor": "چرا خودآگاهی کم‌جاذبه‌ترین و در همان حال پربازده‌ترین سرمایه‌گذاری زندگی توست.",
+            "align": "right",
+            "_css_classes": "adin-card-text"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "229dc9b",
+           "elType": "widget",
+           "settings": {
+            "text": "خواندن جستار",
+            "link": {
+             "url": "#contact",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "right",
+            "size": "md",
+            "_css_classes": "adin-linkbtn"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "e040102",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "6a9be36",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "url": "/wp-content/themes/adin-elementor/assets/images/article-2.webp",
+             "id": "",
+             "alt": "لپ‌تاپ و فنجان قهوه روی میزی مرتب کنار پنجره",
+             "source": "library",
+             "size": ""
+            },
+            "image_size": "full",
+            "_css_classes": "adin-media"
+           },
+           "elements": [],
+           "widgetType": "image"
+          },
+          {
+           "id": "9480236",
+           "elType": "widget",
+           "settings": {
+            "editor": "برندسازی · ۸ دقیقه مطالعه",
+            "align": "right",
+            "_css_classes": "adin-meta"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "96d73de",
+           "elType": "widget",
+           "settings": {
+            "title": "برند یک تصمیم است، نه یک بردِ احساسی",
+            "header_size": "h3",
+            "align": "right",
+            "_css_classes": "adin-card-title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "cd090b3",
+           "elType": "widget",
+           "settings": {
+            "editor": "سه پرسشی که برند شخصی را از تزئین به جهت تبدیل می‌کند.",
+            "align": "right",
+            "_css_classes": "adin-card-text"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "813a8e4",
+           "elType": "widget",
+           "settings": {
+            "text": "خواندن جستار",
+            "link": {
+             "url": "#contact",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "right",
+            "size": "md",
+            "_css_classes": "adin-linkbtn"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "d662650",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "1e27752",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "url": "/wp-content/themes/adin-elementor/assets/images/article-3.webp",
+             "id": "",
+             "alt": "دست‌هایی که در جریان یک جلسه کوچک در دفتر یادداشت می‌نویسند",
+             "source": "library",
+             "size": ""
+            },
+            "image_size": "full",
+            "_css_classes": "adin-media"
+           },
+           "elements": [],
+           "widgetType": "image"
+          },
+          {
+           "id": "c96018e",
+           "elType": "widget",
+           "settings": {
+            "editor": "رهبری · ۵ دقیقه مطالعه",
+            "align": "right",
+            "_css_classes": "adin-meta"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "1b6b140",
+           "elType": "widget",
+           "settings": {
+            "title": "رهبری بدون بلندکردن صدا",
+            "header_size": "h3",
+            "align": "right",
+            "_css_classes": "adin-card-title"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "4961a22",
+           "elType": "widget",
+           "settings": {
+            "editor": "اقتدار به‌ندرت بلندتر است. چهار عادت رهبرانی که مردم آگاهانه دنبالشان می‌کنند.",
+            "align": "right",
+            "_css_classes": "adin-card-text"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "692b7ae",
+           "elType": "widget",
+           "settings": {
+            "text": "خواندن جستار",
+            "link": {
+             "url": "#contact",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "right",
+            "size": "md",
+            "_css_classes": "adin-linkbtn"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "f358985",
+         "elType": "column",
+         "settings": {
+          "_column_size": 34,
+          "_inline_size": null
+         },
+         "elements": [],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "a791a75",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "gap": "no",
+    "css_classes": "adin-sec adin-sec--tint",
+    "_element_id": "testimonials"
+   },
+   "elements": [
+    {
+     "id": "919b893",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null,
+      "css_classes": "adin-head"
+     },
+     "elements": [
+      {
+       "id": "0a6972f",
+       "elType": "widget",
+       "settings": {
+        "editor": "۰۶ — سخن‌ها",
+        "align": "right",
+        "_css_classes": "adin-label"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "2643788",
+       "elType": "widget",
+       "settings": {
+        "title": "مراجعان بعدها چه می‌گویند.",
+        "header_size": "h2",
+        "align": "right",
+        "_css_classes": "adin-title"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "2415829",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "da8f786",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no"
+       },
+       "elements": [
+        {
+         "id": "29486d6",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "01c9dfd",
+           "elType": "widget",
+           "settings": {
+            "testimonial_content": "آمده بودم عنوان بهتری بگیرم. با درک روشن‌تری از آنچه واقعاً نماینده آن هستم بیرون آمدم — و پیشنهاد هم از پی آن آمد.",
+            "testimonial_name": "آرام کاویانی",
+            "testimonial_job": "مدیر محصول، برلین",
+            "testimonial_image": {
+             "url": "/wp-content/themes/adin-elementor/assets/images/avatar-1.webp",
+             "id": ""
+            },
+            "testimonial_alignment": "right",
+            "_css_classes": "adin-quote"
+           },
+           "elements": [],
+           "widgetType": "testimonial"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "a4da60d",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "d60c810",
+           "elType": "widget",
+           "settings": {
+            "testimonial_content": "این کار آرام و دقیق است. شش ماه بعد، تیم رهبری ما به یک زبان صحبت می‌کند و قیف فروش‌مان هم بازتاب همان است.",
+            "testimonial_name": "دانیال رستمی",
+            "testimonial_job": "بنیان‌گذار، کپنهاگ",
+            "testimonial_image": {
+             "url": "/wp-content/themes/adin-elementor/assets/images/avatar-2.webp",
+             "id": ""
+            },
+            "testimonial_alignment": "right",
+            "_css_classes": "adin-quote"
+           },
+           "elements": [],
+           "widgetType": "testimonial"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "8d4a17c",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "1639be1",
+           "elType": "widget",
+           "settings": {
+            "testimonial_content": "آدین پیش از آن‌که حرفی زده باشی، منظور تو را می‌شنود. جایگاه من سرانجام شبیه خودم شده است — و مذاکره‌ها جور دیگری بسته می‌شوند.",
+            "testimonial_name": "سوفیا محمدی",
+            "testimonial_job": "مشاور مستقل، میلان",
+            "testimonial_image": {
+             "url": "/wp-content/themes/adin-elementor/assets/images/avatar-3.webp",
+             "id": ""
+            },
+            "testimonial_alignment": "right",
+            "_css_classes": "adin-quote"
+           },
+           "elements": [],
+           "widgetType": "testimonial"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "7bde4f5",
+         "elType": "column",
+         "settings": {
+          "_column_size": 34,
+          "_inline_size": null
+         },
+         "elements": [],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "040c2e7",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "gap": "no",
+    "css_classes": "adin-cta",
+    "_element_id": "contact"
+   },
+   "elements": [
+    {
+     "id": "7718c32",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "b3af1e9",
+       "elType": "widget",
+       "settings": {
+        "editor": "۰۷ — شروع",
+        "align": "right",
+        "_css_classes": "adin-label adin-label--light"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "68c6f4d",
+       "elType": "widget",
+       "settings": {
+        "title": "فصل تازه‌ات را آگاهانه آغاز کن.",
+        "header_size": "h2",
+        "align": "right",
+        "_css_classes": "adin-cta-title"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "6ac2334",
+       "elType": "widget",
+       "settings": {
+        "editor": "گفت‌وگویی سی‌دقیقه‌ای برای روشن‌کردن اینکه کجایی، کجا می‌خواهی باشی و کوتاه‌ترین مسیر صادقانه میان این دو چیست.",
+        "align": "right",
+        "_css_classes": "adin-cta-text"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "721fcef",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no",
+        "css_classes": "adin-cta-actions"
+       },
+       "elements": [
+        {
+         "id": "8fdf1a5",
+         "elType": "column",
+         "settings": {
+          "_column_size": 30,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "fdc1957",
+           "elType": "widget",
+           "settings": {
+            "text": "شروع مسیر",
+            "link": {
+             "url": "mailto:hello@adinbranding.com?subject=%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%20%D8%AC%D9%84%D8%B3%D9%87%20%D8%A2%D8%B4%D9%86%D8%A7%DB%8C%DB%8C",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "right",
+            "size": "md",
+            "_css_classes": "adin-btn adin-btn--light"
+           },
+           "elements": [],
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "e747bb2",
+         "elType": "column",
+         "settings": {
+          "_column_size": 40,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "99e70f7",
+           "elType": "widget",
+           "settings": {
+            "editor": "<a href=\"mailto:hello@adinbranding.com\">hello@adinbranding.com</a>",
+            "align": "right",
+            "_css_classes": "adin-mail"
+           },
+           "elements": [],
+           "widgetType": "text-editor"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "af36c51",
+       "elType": "widget",
+       "settings": {
+        "editor": "در حال پذیرش چهار مراجع جدید برای فصل پیش رو.",
+        "align": "right",
+        "_css_classes": "adin-cta-note"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "dfc028e",
+   "elType": "section",
+   "settings": {
+    "layout": "boxed",
+    "gap": "no",
+    "css_classes": "adin-footer"
+   },
+   "elements": [
+    {
+     "id": "d89fb49",
+     "elType": "column",
+     "settings": {
+      "_column_size": 34,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "e2dbb5b",
+       "elType": "section",
+       "settings": {
+        "layout": "boxed",
+        "gap": "no",
+        "css_classes": "adin-brand"
+       },
+       "elements": [
+        {
+         "id": "15fe828",
+         "elType": "column",
+         "settings": {
+          "_column_size": 40,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "c2272f8",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "url": "/wp-content/themes/adin-elementor/assets/brand-mark.svg",
+             "id": "",
+             "alt": "نشان آدین برندینگ",
+             "source": "library",
+             "size": ""
+            },
+            "image_size": "full",
+            "_css_classes": "adin-brand-mark"
+           },
+           "elements": [],
+           "widgetType": "image"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "3478cd5",
+         "elType": "column",
+         "settings": {
+          "_column_size": 60,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "741a36e",
+           "elType": "widget",
+           "settings": {
+            "title": "ADIN",
+            "header_size": "div",
+            "align": "left",
+            "_css_classes": "adin-brand-name"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          },
+          {
+           "id": "776e001",
+           "elType": "widget",
+           "settings": {
+            "title": "BRANDING",
+            "header_size": "div",
+            "align": "left",
+            "_css_classes": "adin-brand-suffix"
+           },
+           "elements": [],
+           "widgetType": "heading"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "b63c2ad",
+       "elType": "widget",
+       "settings": {
+        "editor": "کوچینگ و مشاوره برای کسانی که می‌خواهند در اندیشه، رهبری و نامشان یگانه و فراموش‌نشدنی باشند.",
+        "align": "right",
+        "_css_classes": "adin-footer-text"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "e6789db",
+       "elType": "widget",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "5caf9d",
+          "text": "",
+          "selected_icon": {
+           "value": "fab fa-linkedin-in",
+           "library": "fa-brands"
+          },
+          "link": {
+           "url": "https://www.linkedin.com/",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "1ded08",
+          "text": "",
+          "selected_icon": {
+           "value": "fab fa-instagram",
+           "library": "fa-brands"
+          },
+          "link": {
+           "url": "https://www.instagram.com/",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "140262",
+          "text": "",
+          "selected_icon": {
+           "value": "fab fa-x-twitter",
+           "library": "fa-brands"
+          },
+          "link": {
+           "url": "https://x.com/",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "8ad7de",
+          "text": "",
+          "selected_icon": {
+           "value": "fab fa-youtube",
+           "library": "fa-brands"
+          },
+          "link": {
+           "url": "https://www.youtube.com/",
+           "is_external": "",
+           "nofollow": ""
+          }
+         }
+        ],
+        "view": "inline",
+        "space_between": {
+         "unit": "px",
+         "size": 10
+        },
+        "_css_classes": "adin-social"
+       },
+       "elements": [],
+       "widgetType": "icon-list"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "55829ed",
+     "elType": "column",
+     "settings": {
+      "_column_size": 22,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "1c0cbe4",
+       "elType": "widget",
+       "settings": {
+        "title": "مسیرها",
+        "header_size": "h2",
+        "align": "right",
+        "_css_classes": "adin-footer-heading"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "3675920",
+       "elType": "widget",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "8e72b8",
+          "text": "خانه",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#top",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "afca65",
+          "text": "درباره من",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#about",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "f2b242",
+          "text": "خدمات",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#services",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "189874",
+          "text": "مقالات",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#journal",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "1524f8",
+          "text": "سخن‌ها",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#testimonials",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "d3a556",
+          "text": "تماس",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#contact",
+           "is_external": "",
+           "nofollow": ""
+          }
+         }
+        ],
+        "view": "traditional",
+        "space_between": {
+         "unit": "px",
+         "size": 8
+        },
+        "_css_classes": "adin-footer-links"
+       },
+       "elements": [],
+       "widgetType": "icon-list"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "89b9bca",
+     "elType": "column",
+     "settings": {
+      "_column_size": 22,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "0cdc29b",
+       "elType": "widget",
+       "settings": {
+        "title": "خدمات",
+        "header_size": "h2",
+        "align": "right",
+        "_css_classes": "adin-footer-heading"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "61812e4",
+       "elType": "widget",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "e0f515",
+          "text": "توسعه فردی",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#personal-development",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "0c21a9",
+          "text": "خودآگاهی",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#self-awareness",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "18b278",
+          "text": "برندسازی شخصی",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#branding",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "65f827",
+          "text": "توسعه کسب‌وکار",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#business-growth",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "c781c1",
+          "text": "روش کار",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "#method",
+           "is_external": "",
+           "nofollow": ""
+          }
+         }
+        ],
+        "view": "traditional",
+        "space_between": {
+         "unit": "px",
+         "size": 8
+        },
+        "_css_classes": "adin-footer-links"
+       },
+       "elements": [],
+       "widgetType": "icon-list"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "ff51ae8",
+     "elType": "column",
+     "settings": {
+      "_column_size": 22,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "da7c6a5",
+       "elType": "widget",
+       "settings": {
+        "title": "تماس",
+        "header_size": "h2",
+        "align": "right",
+        "_css_classes": "adin-footer-heading"
+       },
+       "elements": [],
+       "widgetType": "heading"
+      },
+      {
+       "id": "6ee7385",
+       "elType": "widget",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "9041c7",
+          "text": "hello@adinbranding.com",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "mailto:hello@adinbranding.com",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "adbd8e",
+          "text": "تهران، ایران",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "_id": "40372b",
+          "text": "جلسات آنلاین در سراسر جهان",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          },
+          "link": {
+           "url": "",
+           "is_external": "",
+           "nofollow": ""
+          }
+         }
+        ],
+        "view": "traditional",
+        "space_between": {
+         "unit": "px",
+         "size": 8
+        },
+        "_css_classes": "adin-footer-links"
+       },
+       "elements": [],
+       "widgetType": "icon-list"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "2aff3fe",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "2537214",
+       "elType": "widget",
+       "settings": {
+        "editor": "<a href=\"mailto:hello@adinbranding.com?subject=%D8%B9%D8%B6%D9%88%DB%8C%D8%AA%20%D8%AF%D8%B1%20%D8%AE%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87\">عضویت در خبرنامه آرام</a> — ماهی یک جستار اندیشیده. بدون هیاهو، بدون فروش.",
+        "align": "right",
+        "_css_classes": "adin-footer-text"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      },
+      {
+       "id": "7019c01",
+       "elType": "widget",
+       "settings": {
+        "editor": "© ۱۴۰۵ آدین برندینگ — تمامی حقوق محفوظ است.",
+        "align": "right",
+        "_css_classes": "adin-footer-bottom"
+       },
+       "elements": [],
+       "widgetType": "text-editor"
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "template": "elementor_canvas"
+ },
+ "version": "0.4",
+ "title": "Adinbranding — صفحه اصلی",
+ "type": "page"
+}

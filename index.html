@@ -86,7 +86,8 @@
 <main id="main">
 
   <!-- ============ HERO ============ -->
-  <section class="hero" aria-labelledby="hero-title">
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <div class="hero__stage">
     <div class="hero__visual" aria-hidden="true">
       <svg class="hero__scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
         <defs>
@@ -254,36 +255,73 @@
     </div>
     <div class="hero__scrim" aria-hidden="true"></div>
 
-    <div class="shell hero__inner">
-      <div class="hero__copy">
-        <p class="eyebrow"><i class="dot" aria-hidden="true"></i>توسعه فردی <span aria-hidden="true">·</span> برندسازی <span aria-hidden="true">·</span> رهبری</p>
+    <div class="hero__beats">
+      <div class="hero__beat hero__beat--lead" data-hero-beat>
+        <div class="shell hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow"><i class="dot" aria-hidden="true"></i>توسعه فردی <span aria-hidden="true">·</span> برندسازی <span aria-hidden="true">·</span> رهبری</p>
 
-        <h1 class="hero__title" id="hero-title">
-          <span class="hero__line">توانایی‌هایت را کشف کن.</span>
-          <span class="hero__line"><span class="accent">هویتت</span> را بساز.</span>
-          <span class="hero__line">آینده‌ات را دگرگون کن.</span>
-        </h1>
+            <h1 class="hero__title" id="hero-title">
+              <span class="hero__line">توانایی‌هایت را کشف کن.</span>
+              <span class="hero__line"><span class="accent">هویتت</span> را بساز.</span>
+              <span class="hero__line">آینده‌ات را دگرگون کن.</span>
+            </h1>
 
-        <p class="hero__sub">توانمندسازی افراد و کسب‌وکارها از مسیر خودآگاهی، برندسازی شخصی و رشد استراتژیک.</p>
+            <p class="hero__sub">توانمندسازی افراد و کسب‌وکارها از مسیر خودآگاهی، برندسازی شخصی و رشد استراتژیک.</p>
 
-        <div class="hero__actions">
-          <a class="btn btn--gradient" href="#about">بیشتر بدانید</a>
-          <a class="btn btn--ghost" href="#services">
-            مشاهده خدمات
-            <svg class="ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-          </a>
+            <div class="hero__actions">
+              <a class="btn btn--gradient" href="#about">بیشتر بدانید</a>
+              <a class="btn btn--ghost" href="#services">
+                مشاهده خدمات
+                <svg class="ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+
+            <ul class="hero__facts" aria-label="نگاهی به سابقه">
+              <li><strong>۱۲</strong><span>سال تجربه</span></li>
+              <li><strong>۲۴۰+</strong><span>همراه همراهی‌شده</span></li>
+              <li><strong>۱۸</strong><span>کشور</span></li>
+            </ul>
+          </div>
         </div>
+      </div>
 
-        <ul class="hero__facts" aria-label="نگاهی به سابقه">
-          <li><strong>۱۲</strong><span>سال تجربه</span></li>
-          <li><strong>۲۴۰+</strong><span>همراه همراهی‌شده</span></li>
-          <li><strong>۱۸</strong><span>کشور</span></li>
-        </ul>
+      <div class="hero__beat" data-hero-beat>
+        <div class="shell hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow"><i class="dot" aria-hidden="true"></i>۰۲ — خودآگاهی</p>
+            <h2 class="hero__statement">الگوهایت را پیش از آن‌که <span class="accent">به جای تو تصمیم بگیرند</span> بشناس.</h2>
+            <a class="link-arrow" href="#self-awareness">
+              بیشتر بخوانید
+              <svg class="ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__beat" data-hero-beat>
+        <div class="shell hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow"><i class="dot" aria-hidden="true"></i>۰۳ — برندسازی شخصی</p>
+            <h2 class="hero__statement">به دلایل درست شناخته شو؛ <span class="accent">جایگاه، لحن و هویت بصری</span> در یک حضور منسجم.</h2>
+            <a class="link-arrow" href="#branding">
+              از اینجا شروع کن
+              <svg class="ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
 
     <div class="hero__rail" aria-hidden="true">
       <span>از ۱۳۹۳ — تهران</span>
+    </div>
+
+    <div class="hero__hint" aria-hidden="true">
+      <span>اسکرول کنید</span>
+      <i></i>
+    </div>
+    <div class="hero__progress" aria-hidden="true"><span></span></div>
     </div>
   </section>
 
