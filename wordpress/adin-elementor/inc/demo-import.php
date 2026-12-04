@@ -34,6 +34,7 @@ function adin_elementor_import_media() {
 	$dir = get_template_directory() . '/assets/';
 	$list = array_merge(
 		(array) glob( $dir . '*.svg' ),
+		(array) glob( $dir . '*.mp4' ),
 		(array) glob( $dir . 'images/*.webp' ),
 		(array) glob( $dir . 'images/*.jpg' )
 	);
@@ -115,6 +116,9 @@ function adin_elementor_replace_images( $nodes, $map ) {
 			}
 			if ( 'testimonial' === $node['widgetType'] ) {
 				$keys[] = 'testimonial_image';
+			}
+			if ( 'video' === $node['widgetType'] ) {
+				$keys[] = 'hosted_url';
 			}
 
 			foreach ( $keys as $key ) {

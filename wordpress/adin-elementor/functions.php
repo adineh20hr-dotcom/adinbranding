@@ -66,8 +66,8 @@ add_action( 'wp_enqueue_scripts', 'adin_elementor_assets' );
  */
 function adin_elementor_favicon() {
 	printf(
-		'<link rel="icon" href="%s" type="image/svg+xml">' . "\n",
-		esc_url( get_template_directory_uri() . '/assets/favicon.svg' )
+		'<link rel="icon" href="%s" type="image/png">' . "\n",
+		esc_url( get_template_directory_uri() . '/assets/brand-badge.png' )
 	);
 }
 add_action( 'wp_head', 'adin_elementor_favicon', 1 );

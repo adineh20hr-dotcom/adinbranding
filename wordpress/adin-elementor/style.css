@@ -3,7 +3,7 @@ Theme Name: Adin Elementor
 Theme URI: https://adinbranding.com
 Author: Adinbranding
 Description: قالب مینیمال و راست‌به‌چپ آدین برندینگ برای ساخت کامل صفحه با المنتور. طراحی دارک لاکچری، رنگ‌های سرمه‌ای و فیروزه‌ای، فونت وزیرمتن.
-Version: 1.1.1
+Version: 1.2.0
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
@@ -25,12 +25,17 @@ Tags: rtl-language-support, custom-colors, custom-menu, editor-style, full-width
   --turquoise: #1BC7C8;
   --turquoise-soft: #7FE3E3;
   --turquoise-ink: #04182F;
+  /* Turquoise dark enough to stay readable on the light hero surface. */
+  --turquoise-deep: #0B7679;
   --red: #FF0506;
 
+  --paper: #F4F7FB;
+  --navy-text: #24395C;
+
   --white: #FFFFFF;
-  --text: rgba(255, 255, 255, 0.94);
-  --muted: rgba(233, 240, 255, 0.66);
-  --muted-strong: rgba(233, 240, 255, 0.8);
+  --text: rgba(255, 255, 255, 0.96);
+  --muted: rgba(233, 240, 255, 0.76);
+  --muted-strong: rgba(233, 240, 255, 0.9);
 
   --line: rgba(255, 255, 255, 0.12);
   --line-soft: rgba(255, 255, 255, 0.08);
@@ -221,43 +226,41 @@ a { color: inherit; text-decoration: none; }
   max-width: var(--shell);
   min-height: 64px;
   padding: 0.4rem clamp(0.85rem, 1.6vw, 1.35rem);
-  border: 1px solid rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(10, 36, 86, 0.12);
   border-radius: 20px;
-  background: rgba(6, 22, 52, 0.42);
-  -webkit-backdrop-filter: blur(18px) saturate(150%);
-  backdrop-filter: blur(18px) saturate(150%);
-  box-shadow: 0 18px 42px -32px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  background: rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+  box-shadow: 0 18px 40px -30px rgba(4, 16, 42, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 
 .adin-nav .elementor-container { align-items: center; }
 .adin-nav .elementor-column { align-self: center; }
-.adin-brand .elementor-container { align-items: center; gap: 0.5rem; }
-.adin-brand-name .elementor-heading-title,
-.adin-brand-suffix .elementor-heading-title { text-align: left; }
+.adin-brand .elementor-container { align-items: center; gap: 0.55rem; }
 
 .adin-brand-mark img {
   display: block;
-  width: 26px;
-  height: auto;
-  filter: drop-shadow(0 0 14px rgba(27, 199, 200, 0.35));
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
 }
 .adin-brand-name .elementor-heading-title {
   font-family: var(--font);
-  font-size: 1.0625rem;
-  font-weight: 600;
-  letter-spacing: 0.19em;
-  line-height: 1.1;
-  color: var(--white);
-  direction: ltr;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--navy);
+  margin: 0;
 }
 .adin-brand-suffix .elementor-heading-title {
   font-family: var(--font);
-  font-size: 0.6875rem;
+  font-size: 0.625rem;
   font-weight: 600;
-  letter-spacing: 0.205em;
-  line-height: 1.1;
-  color: var(--white);
-  direction: ltr;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  color: rgba(10, 36, 86, 0.64);
+  margin: 0;
 }
 
 .adin-navlinks .elementor-icon-list-items { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem clamp(0.6rem, 1.3vw, 1.35rem); }
@@ -265,12 +268,34 @@ a { color: inherit; text-decoration: none; }
 .adin-navlinks .elementor-icon-list-text {
   font-size: 0.9rem;
   font-weight: 500;
-  color: var(--white);
-  opacity: 0.76;
+  color: var(--navy);
+  opacity: 0.78;
   padding: 0;
   transition: color 0.3s var(--ease), opacity 0.3s var(--ease);
 }
-.adin-navlinks .elementor-icon-list-item a:hover .elementor-icon-list-text { color: var(--turquoise); opacity: 1; }
+.adin-navlinks .elementor-icon-list-item a:hover .elementor-icon-list-text { color: var(--turquoise-deep); opacity: 1; }
+
+/* Hamburger: only on narrow screens, where it opens the link row below the bar.
+   Prefixed with `.elementor-page` so Elementor's kit button styles cannot win. */
+.elementor-page .adin-nav-toggle { display: none; }
+.elementor-page .adin-nav-toggle .elementor-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 1px solid rgba(10, 36, 86, 0.18);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--navy);
+  box-shadow: none;
+}
+.elementor-page .adin-nav-toggle .elementor-button:hover { background: rgba(10, 36, 86, 0.07); color: var(--navy); }
+.elementor-page .adin-nav-toggle .elementor-button-icon { font-size: 1.05rem; line-height: 1; }
+.elementor-page .adin-nav-toggle .elementor-button-icon i { color: var(--navy); }
 
 /* ==========================================================================
    7. Hero
@@ -283,8 +308,10 @@ a { color: inherit; text-decoration: none; }
   display: block;
   height: 320svh;
   padding: 0;
-  background: var(--navy-ink);
-  color: var(--white);
+  /* The supplied film is light, so the hero surface is light and the page
+     turns navy again further down. */
+  background: var(--paper);
+  color: var(--navy);
   isolation: isolate;
 }
 
@@ -325,41 +352,42 @@ a { color: inherit; text-decoration: none; }
   width: 100%;
   padding: 0;
 }
-.adin-hero-media .elementor-widget-container { height: 100%; }
+.adin-hero-video .elementor-widget-container,
+.adin-hero-video .elementor-wrapper { height: 100%; width: 100%; margin: 0; }
 
-/* Editable background artwork (two classes so Elementor's own
+/* Editable background film (two classes so Elementor's own
    `.elementor-widget { position: relative }` cannot win) */
-.adin-hero-stage .adin-hero-media {
+.adin-hero-stage .adin-hero-video {
   position: absolute;
   inset: 0;
-  z-index: -2;
+  z-index: 0;
   margin: 0;
-  transform: scale(calc(1 + var(--hero-p, 0) * 0.07));
+  transform: scale(calc(1 + var(--hero-p, 0) * 0.05));
   will-change: transform;
 }
-.adin-hero-stage .adin-hero-media img {
+.adin-hero-stage .adin-hero-video video {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-/* Scrim + scroll progress */
+/* Scrim: keeps navy text readable over the light film and lets the hero melt
+   into the navy body of the page at its bottom edge. */
 .adin-hero-stage::before {
   content: "";
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: 1;
   background:
     linear-gradient(to left,
-      rgba(6, 22, 52, 0.97) 0%,
-      rgba(6, 22, 52, 0.93) 24%,
-      rgba(6, 22, 52, 0.62) 46%,
-      rgba(6, 22, 52, 0.12) 74%,
-      rgba(6, 22, 52, 0) 100%),
+      rgba(244, 247, 251, 0.95) 0%,
+      rgba(244, 247, 251, 0.88) 28%,
+      rgba(244, 247, 251, 0.44) 54%,
+      rgba(244, 247, 251, 0) 80%),
     linear-gradient(to top,
-      #061634 0%,
-      rgba(6, 22, 52, 0.55) 18%,
-      rgba(6, 22, 52, 0) 48%);
+      var(--navy) 0%,
+      rgba(10, 36, 86, 0) 22%);
 }
 
 .adin-hero-stage::after {
@@ -379,6 +407,7 @@ a { color: inherit; text-decoration: none; }
 .elementor-section.adin-hero-beat {
   position: absolute;
   inset: 0;
+  z-index: 2;
   display: flex;
   align-items: center;
   padding: calc(var(--header-h) + 1.25rem) 0 0;
@@ -394,7 +423,7 @@ a { color: inherit; text-decoration: none; }
   width: 100%;
 }
 
-.adin-hero .elementor-container { position: relative; z-index: 1; width: 100%; }
+.elementor-section.adin-hero > .elementor-container { position: relative; z-index: 2; width: 100%; }
 
 .adin-hero-statement .elementor-heading-title {
   font-family: var(--font);
@@ -402,7 +431,7 @@ a { color: inherit; text-decoration: none; }
   font-size: clamp(1.5rem, 3.1vw, 2.5rem);
   font-weight: 800;
   line-height: 1.58;
-  color: var(--white);
+  color: var(--navy);
 }
 
 .adin-hero-stage .adin-hero-hint {
@@ -417,7 +446,7 @@ a { color: inherit; text-decoration: none; }
   align-items: center;
   gap: 0.55rem;
   font-size: 0.75rem;
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(255, 255, 255, 0.8);
   translate: -50% 0;
   opacity: calc(1 - var(--hero-p, 0) * 9);
   pointer-events: none;
@@ -434,8 +463,8 @@ a { color: inherit; text-decoration: none; }
 .adin-eyebrow .elementor-heading-title {
   font-family: var(--font);
   font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--turquoise);
+  font-weight: 700;
+  color: var(--turquoise-deep);
   margin: 0 0 1rem;
   line-height: 1.8;
 }
@@ -445,27 +474,27 @@ a { color: inherit; text-decoration: none; }
   font-weight: 800;
   font-size: clamp(1.6rem, 2.9vw, 2.45rem);
   line-height: 1.62;
-  color: var(--white);
+  color: var(--navy);
   margin: 0;
 }
 
 .adin-hero-title .accent,
-.adin-accent { color: var(--turquoise); }
+.adin-accent { color: var(--turquoise-deep); }
 
 .adin-sub .elementor-widget-container p {
   margin-top: 1.25rem;
   max-width: 44ch;
   font-size: 1rem;
   line-height: 1.95;
-  color: var(--muted-strong);
+  color: var(--navy-text);
 }
 
 .adin-hero-actions { margin-top: clamp(1.75rem, 3vh, 2.5rem); }
 .adin-hero-actions .elementor-container { gap: 0.75rem; flex-wrap: wrap; }
 
 .adin-facts .elementor-icon-list-items { display: flex; flex-wrap: wrap; gap: 0.5rem 2.25rem; }
-.adin-facts .elementor-icon-list-text { color: var(--muted); font-size: 0.9375rem; padding: 0; }
-.adin-facts .elementor-icon-list-text strong { color: var(--white); font-weight: 700; }
+.adin-facts .elementor-icon-list-text { color: #3E5375; font-size: 0.9375rem; padding: 0; }
+.adin-facts .elementor-icon-list-text strong { color: var(--navy); font-weight: 700; }
 
 /* ==========================================================================
    8. Keyword strip
@@ -645,6 +674,12 @@ a { color: inherit; text-decoration: none; }
   border-top: 1px solid var(--line-soft);
 }
 
+.adin-footer-brand { margin-bottom: 1.25rem; }
+.adin-footer-logo { max-width: 180px; }
+.adin-footer-logo img { width: 180px; height: auto; border-radius: 16px; }
+.adin-footer-brand .adin-brand-name .elementor-heading-title { color: var(--white); margin-top: 0.75rem; }
+.adin-footer-brand .adin-brand-suffix .elementor-heading-title { color: rgba(255, 255, 255, 0.66); }
+
 .adin-footer-heading .elementor-heading-title {
   font-family: var(--font);
   font-size: 0.8125rem;
@@ -703,14 +738,15 @@ a { color: inherit; text-decoration: none; }
 }
 .adin-theme-brand {
   display: flex;
-  flex-direction: column;
-  line-height: 1.1;
+  align-items: center;
+  gap: 0.6rem;
+  line-height: 1.2;
   color: var(--white);
-  font-weight: 600;
-  letter-spacing: 0.19em;
-  direction: ltr;
+  font-weight: 700;
 }
-.adin-theme-brand span { font-size: 0.6875rem; letter-spacing: 0.205em; }
+.adin-theme-brand__mark { width: 38px; height: 38px; border-radius: 11px; }
+.adin-theme-brand__text { display: flex; flex-direction: column; font-size: 1rem; }
+.adin-theme-brand__text small { font-size: 0.625rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.66; }
 .adin-theme-nav ul { display: flex; flex-wrap: wrap; gap: 1rem; font-size: 0.9rem; }
 .adin-theme-nav a { color: var(--white); opacity: 0.8; }
 .adin-theme-nav a:hover { color: var(--turquoise); opacity: 1; }
@@ -727,17 +763,65 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 1180px) {
   .adin-navlinks .elementor-icon-list-items { gap: 0.3rem 0.75rem; }
   .adin-navlinks .elementor-icon-list-text { font-size: 0.82rem; }
+  /* The copy column is wide here, so the light scrim reaches further across. */
+  .adin-hero-stage::before {
+    background:
+      linear-gradient(to left,
+        rgba(244, 247, 251, 0.97) 0%,
+        rgba(244, 247, 251, 0.94) 42%,
+        rgba(244, 247, 251, 0.6) 64%,
+        rgba(244, 247, 251, 0) 88%),
+      linear-gradient(to top, var(--navy) 0%, rgba(10, 36, 86, 0) 22%);
+  }
+}
+
+/* Tablet bar: the CTA steps aside so the eight links stay on one row. */
+@media (min-width: 901px) and (max-width: 1100px) {
+  .elementor-page .adin-nav .adin-nav-cta { display: none; }
+  .elementor-page .adin-nav > .elementor-container > .adin-nav-menu { flex: 1 1 auto !important; width: auto !important; min-width: 0; }
+  .adin-navlinks .elementor-icon-list-items { gap: 0.3rem 0.55rem; }
+  .adin-navlinks .elementor-icon-list-text { font-size: 0.78rem; }
 }
 
 @media (max-width: 980px) {
-  .adin-navlinks { display: none; }
   .adin-hero-stage.elementor-inner-section { min-height: clamp(560px, 88svh, 820px); }
+  /* The text column covers most of the frame here, so the light veil covers
+     the film evenly and the navy copy keeps its contrast. */
+  .adin-hero-stage::before {
+    background:
+      linear-gradient(to top, var(--navy) 0%, rgba(10, 36, 86, 0) 24%),
+      linear-gradient(rgba(244, 247, 251, 0.8), rgba(244, 247, 251, 0.78));
+  }
+}
+
+/* Narrow screens: the link row folds into a hamburger panel inside the bar. */
+@media (max-width: 900px) {
+  .elementor-page .adin-nav-toggle { display: block; }
+  .elementor-page .adin-nav > .elementor-container { flex-wrap: wrap; align-items: center; }
+  .elementor-page .adin-nav > .elementor-container > .elementor-column { width: auto !important; flex: 0 0 auto !important; }
+  .elementor-page .adin-nav > .elementor-container > .adin-nav-brand { flex: 1 1 auto !important; min-width: 0; }
+  .elementor-page .adin-brand > .elementor-container { flex-wrap: nowrap; }
+  .elementor-page .adin-brand > .elementor-container > .elementor-column { width: auto !important; flex: 0 0 auto !important; }
+  .elementor-page .adin-nav .adin-nav-cta { display: none; }
+  .elementor-page .adin-nav > .elementor-container > .adin-nav-menu {
+    order: 3;
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    display: none;
+  }
+  .elementor-page .adin-nav.is-open > .elementor-container > .adin-nav-menu { display: block; }
+  .adin-nav-menu .elementor-widget-wrap { padding-top: 0.45rem; }
+  .adin-navlinks .elementor-icon-list-items { flex-direction: column; align-items: stretch; gap: 0; }
+  .adin-navlinks .elementor-icon-list-item { border-top: 1px solid rgba(10, 36, 86, 0.1); }
+  .adin-navlinks .elementor-icon-list-item a { display: block; }
+  .adin-navlinks .elementor-icon-list-text { display: block; padding: 0.6rem 0.15rem; font-size: 0.95rem; opacity: 0.9; }
 }
 
 @media (max-width: 720px) {
   body { font-size: 1rem; }
   .elementor-section.adin-nav { inset: 12px 0 auto 0; }
   .adin-nav > .elementor-container { min-height: 58px; border-radius: 16px; }
+  .adin-brand-mark img { width: 34px; height: 34px; border-radius: 9px; }
   .adin-brand-name .elementor-heading-title { font-size: 0.9375rem; }
   .elementor-section.adin-hero { height: 280svh; }
   .elementor-section.adin-hero-beat { padding-top: calc(var(--header-h) + 0.75rem); }
@@ -786,7 +870,7 @@ a { color: inherit; text-decoration: none; }
 }
 .elementor-page .adin-btn--ghost .elementor-button {
   background: transparent;
-  color: var(--white);
+  color: var(--navy);
   box-shadow: none;
   padding-inline: 0.35rem;
 }
@@ -804,7 +888,7 @@ a { color: inherit; text-decoration: none; }
   font-weight: 800;
   font-size: clamp(1.6rem, 2.9vw, 2.45rem);
   line-height: 1.62;
-  color: var(--white);
+  color: var(--navy);
 }
 .elementor-page .adin-hero-statement .elementor-heading-title {
   max-width: 24ch;
@@ -812,32 +896,39 @@ a { color: inherit; text-decoration: none; }
   font-weight: 800;
   font-size: clamp(1.5rem, 3.1vw, 2.5rem);
   line-height: 1.58;
-  color: var(--white);
+  color: var(--navy);
 }
 .elementor-page .adin-eyebrow .elementor-heading-title {
   font-family: var(--font);
   font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--turquoise);
+  font-weight: 700;
+  color: var(--turquoise-deep);
   margin: 0 0 1rem;
 }
 .elementor-page .adin-sub .elementor-widget-container p {
   font-size: 1rem;
   line-height: 1.95;
-  color: var(--muted-strong);
+  color: var(--navy-text);
 }
-.elementor-page .adin-brand-name .elementor-heading-title,
+.elementor-page .adin-brand-name .elementor-heading-title {
+  font-family: var(--font);
+  color: var(--navy);
+}
 .elementor-page .adin-brand-suffix .elementor-heading-title {
   font-family: var(--font);
-  color: var(--white);
+  color: rgba(10, 36, 86, 0.64);
 }
 .elementor-page .adin-navlinks .elementor-icon-list-text {
   font-size: 0.9rem;
   font-weight: 500;
-  color: var(--white);
-  opacity: 0.76;
+  color: var(--navy);
+  opacity: 0.78;
 }
 .elementor-page .adin-facts .elementor-icon-list-text {
-  color: var(--muted);
+  color: #3E5375;
   font-size: 0.9375rem;
 }
+/* Section headings and card titles on the navy body: white, not the kit blue. */
+.elementor-page .adin-title .elementor-heading-title { color: var(--white); }
+.elementor-page .adin-card .elementor-icon-box-title,
+.elementor-page .adin-card .elementor-icon-box-title a { color: var(--white); }

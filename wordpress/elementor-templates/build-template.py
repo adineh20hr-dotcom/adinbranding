@@ -66,6 +66,23 @@ def btn(text, url, cls="adin-btn", size="md"):
     )
 
 
+def video(file_name, cls=None):
+    """Hosted MP4 as a normal Elementor video widget, so it stays replaceable."""
+    return w(
+        "video",
+        {
+            "video_type": "hosted",
+            "hosted_url": {"url": THEME_ASSETS + "/" + file_name, "id": "", "source": "library"},
+            "autoplay": "",
+            "mute": "yes",
+            "loop": "yes",
+            "controls": "",
+            "lazy_load": "",
+            "_css_classes": cls,
+        },
+    )
+
+
 def img(file_name, alt, cls=None, folder="images"):
     base = THEME_ASSETS + ("/" + folder if folder else "")
     settings = {
@@ -152,10 +169,13 @@ DIAGRAM = (
 # ---------------------------------------------------------------- 1. navigation
 brand = sec(
     [
-        col(40, [img("brand-mark.svg", "نشان آدین برندینگ", "adin-brand-mark", folder="")], inner=True),
+        col(42, [img("brand-badge.png", "نشان آدین برندینگ", "adin-brand-mark", folder="")], inner=True),
         col(
-            60,
-            [h("ADIN", "div", "adin-brand-name", align="left"), h("BRANDING", "div", "adin-brand-suffix", align="left")],
+            58,
+            [
+                h("آدین برندینگ", "div", "adin-brand-name", align="right"),
+                h("AdinBranding", "div", "adin-brand-suffix", align="right"),
+            ],
             inner=True,
         ),
     ],
@@ -163,9 +183,20 @@ brand = sec(
     inner=True,
 )
 
+nav_toggle = w(
+    "button",
+    {
+        "text": "",
+        "selected_icon": {"value": "fas fa-bars", "library": "fa-solid"},
+        "align": "left",
+        "size": "sm",
+        "_css_classes": "adin-nav-toggle",
+    },
+)
+
 nav = sec(
     [
-        col(30, [brand]),
+        col(30, [brand], cls="adin-nav-brand"),
         col(
             45,
             [
@@ -183,8 +214,16 @@ nav = sec(
                     cls="adin-navlinks",
                 )
             ],
+            cls="adin-nav-menu",
         ),
-        col(25, [btn("شروع مسیر", "#contact", "adin-btn", "sm")]),
+        col(
+            25,
+            [
+                btn("شروع مسیر", "#contact", "adin-btn adin-nav-cta", "sm"),
+                nav_toggle,
+            ],
+            cls="adin-nav-cta-col",
+        ),
     ],
     cls="adin-nav",
 )
@@ -277,7 +316,7 @@ hero_stage = sec(
         col(
             100,
             [
-                img("hero-scene.svg", "تصویر انتزاعی هیرو — آدین برندینگ", "adin-hero-media", folder=""),
+                video("hero.mp4", "adin-hero-video"),
                 beat1,
                 beat2,
                 beat3,
@@ -672,10 +711,17 @@ cta = sec(
 # ---------------------------------------------------------------- 11. footer
 footer_brand = sec(
     [
-        col(40, [img("brand-mark.svg", "نشان آدین برندینگ", "adin-brand-mark", folder="")], inner=True),
-        col(60, [h("ADIN", "div", "adin-brand-name", align="left"), h("BRANDING", "div", "adin-brand-suffix", align="left")], inner=True),
+        col(
+            100,
+            [
+                img("logo-adin-branding.jpg", "لوگوی آدین برندینگ", "adin-footer-logo"),
+                h("آدین برندینگ", "div", "adin-brand-name", align="right"),
+                h("AdinBranding", "div", "adin-brand-suffix", align="right"),
+            ],
+            inner=True,
+        )
     ],
-    cls="adin-brand",
+    cls="adin-footer-brand",
     inner=True,
 )
 

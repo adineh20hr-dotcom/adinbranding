@@ -20,7 +20,8 @@
 <header class="adin-theme-header">
 	<div class="adin-theme-header__inner">
 		<a class="adin-theme-brand" href="<?php echo esc_url( home_url( '/' ) ); ?>">
-			ADIN<span>BRANDING</span>
+			<img class="adin-theme-brand__mark" src="<?php echo esc_url( get_template_directory_uri() . '/assets/brand-badge.png' ); ?>" alt="آدین برندینگ" width="38" height="38">
+			<span class="adin-theme-brand__text">آدین برندینگ<small>AdinBranding</small></span>
 		</a>
 
 		<?php
