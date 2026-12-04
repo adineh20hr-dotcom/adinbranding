@@ -62,6 +62,17 @@ function adin_elementor_assets() {
 add_action( 'wp_enqueue_scripts', 'adin_elementor_assets' );
 
 /**
+ * Brand favicon, so browsers never fall back to guessing /favicon.ico.
+ */
+function adin_elementor_favicon() {
+	printf(
+		'<link rel="icon" href="%s" type="image/svg+xml">' . "\n",
+		esc_url( get_template_directory_uri() . '/assets/favicon.svg' )
+	);
+}
+add_action( 'wp_head', 'adin_elementor_favicon', 1 );
+
+/**
  * Allow the bundled SVG artwork (logo mark, hero scene) into the Media Library
  * so it can be picked and replaced from Elementor's image controls.
  */
