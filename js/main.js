@@ -16,6 +16,50 @@
   };
   onScrollHeader();
 
+  /* ---------- 1b. Scroll-linked hero ---------- */
+  var hero = document.querySelector(".hero");
+
+  if (hero) {
+    var beats = Array.prototype.slice.call(hero.querySelectorAll("[data-hero-beat]"));
+    /* each beat: [fadeInStart, fullStart, fullEnd, fadeOutEnd] as a share of the hero scroll */
+    var beatRanges = [[-1, -0.5, 0.18, 0.3], [0.26, 0.4, 0.56, 0.66], [0.6, 0.72, 1.4, 1.8]];
+    var heroQueued = false;
+
+    var clamp01 = function (value) { return Math.max(0, Math.min(1, value)); };
+
+    var paintHero = function () {
+      heroQueued = false;
+      var distance = hero.offsetHeight - window.innerHeight;
+      var p = distance > 0 ? clamp01(-hero.getBoundingClientRect().top / distance) : 0;
+      hero.style.setProperty("--hero-p", p.toFixed(4));
+
+      if (reduceMotion) return;
+
+      beats.forEach(function (beat, i) {
+        var range = beatRanges[i] || beatRanges[beatRanges.length - 1];
+        var opacity;
+
+        if (p < range[1]) opacity = clamp01((p - range[0]) / (range[1] - range[0]));
+        else if (p <= range[2]) opacity = 1;
+        else opacity = 1 - clamp01((p - range[2]) / (range[3] - range[2]));
+
+        beat.style.opacity = opacity.toFixed(3);
+        beat.style.transform = "translate3d(0," + ((1 - opacity) * (p < range[1] ? 26 : -26)).toFixed(1) + "px,0)";
+        beat.style.pointerEvents = opacity > 0.6 ? "auto" : "none";
+      });
+    };
+
+    var requestHeroPaint = function () {
+      if (heroQueued) return;
+      heroQueued = true;
+      window.requestAnimationFrame(paintHero);
+    };
+
+    window.addEventListener("scroll", requestHeroPaint, { passive: true });
+    window.addEventListener("resize", requestHeroPaint);
+    paintHero();
+  }
+
   /* ---------- 2. Mobile navigation ---------- */
   var toggle = document.querySelector(".nav-toggle");
   var mobileNav = document.getElementById("mobile-nav");
@@ -191,7 +235,19 @@
     });
   }
 
-  /* ---------- 7. Single scroll listener ---------- */
+  /* ---------- 7. Hero scene scroll progress ---------- */
+  var heroSection = document.querySelector(".hero");
+
+  function onScrollHero() {
+    if (!heroSection || reduceMotion) return;
+    var height = heroSection.offsetHeight || 1;
+    var progress = Math.min(1, Math.max(0, window.scrollY / height));
+    heroSection.style.setProperty("--hero-p", progress.toFixed(3));
+  }
+
+  onScrollHero();
+
+  /* ---------- 8. Single scroll listener ---------- */
   var ticking = false;
   window.addEventListener("scroll", function () {
     if (ticking) return;
@@ -199,6 +255,7 @@
     window.requestAnimationFrame(function () {
       onScrollHeader();
       runSpy();
+      onScrollHero();
       ticking = false;
     });
   }, { passive: true });
