@@ -169,9 +169,9 @@ DIAGRAM = (
 # ---------------------------------------------------------------- 1. navigation
 brand = sec(
     [
-        col(42, [img("brand-badge.png", "نشان آدین برندینگ", "adin-brand-mark", folder="")], inner=True),
+        col(40, [img("brand-badge.png", "نشان آدین برندینگ", "adin-brand-mark", folder="")], inner=True),
         col(
-            58,
+            60,
             [
                 h("آدین برندینگ", "div", "adin-brand-name", align="right"),
                 h("AdinBranding", "div", "adin-brand-suffix", align="right"),
@@ -196,9 +196,9 @@ nav_toggle = w(
 
 nav = sec(
     [
-        col(30, [brand], cls="adin-nav-brand"),
+        col(25, [brand], cls="adin-nav-brand"),
         col(
-            45,
+            55,
             [
                 ilist(
                     [
@@ -212,12 +212,13 @@ nav = sec(
                         ("تماس", "#contact", "", ""),
                     ],
                     cls="adin-navlinks",
+                    space=0,
                 )
             ],
             cls="adin-nav-menu",
         ),
         col(
-            25,
+            20,
             [
                 btn("شروع مسیر", "#contact", "adin-btn adin-nav-cta", "sm"),
                 nav_toggle,
@@ -335,7 +336,17 @@ strip = sec(
     [
         col(
             100,
-            [p("خودآگاهی · برندسازی شخصی · رهبری · هویت · استراتژی · رشد", "adin-strip-text")],
+            [
+                p(
+                    'خودآگاهی <span class="adin-strip-dot">•</span> عزت نفس '
+                    '<span class="adin-strip-dot">•</span> توسعه فردی '
+                    '<span class="adin-strip-dot">•</span> استراتژی '
+                    '<span class="adin-strip-dot">•</span> رشد '
+                    '<span class="adin-strip-dot">•</span> رهبری '
+                    '<span class="adin-strip-dot">•</span> برندسازی',
+                    "adin-strip-text",
+                )
+            ],
         )
     ],
     cls="adin-strip",
@@ -360,12 +371,12 @@ about = sec(
         wrap(sec(
             [
                 col(
-                    45,
+                    40,
                     [img("about-portrait.webp", "پرتره آدین، بنیان‌گذار آدین برندینگ، در نور طبیعی", "adin-portrait")],
                     inner=True,
                 ),
                 col(
-                    55,
+                    60,
                     [
                         p(
                             "<p>دوازده سال است که با بنیان‌گذاران، مدیران و متخصصان مستقل کار می‌کنم؛ درست در لحظه‌ای که هویت‌شان با جاه‌طلبی‌هایشان هم‌خوانی ندارد.</p>"
@@ -434,8 +445,7 @@ principles = sec(
                     inner=True,
                 )
                 for num, title, desc in principle_data
-            ]
-            + [col(34, [], inner=True)],
+            ],
             inner=True,
         )),
     ],
@@ -488,7 +498,7 @@ for index, (slug, num, title, text, tags, image, alt) in enumerate(service_data)
         sec(
             [
                 col(
-                    55,
+                    60,
                     [
                         h(num, "div", "adin-num"),
                         h(title, "h3", "adin-card-title"),
@@ -498,7 +508,7 @@ for index, (slug, num, title, text, tags, image, alt) in enumerate(service_data)
                     ],
                     inner=True,
                 ),
-                col(45, [img(image, alt, "adin-media")], inner=True),
+                col(40, [img(image, alt, "adin-media")], inner=True),
             ],
             cls="adin-service" + (" adin-service--first" if index == 0 else ""),
             anchor=slug,
@@ -618,8 +628,7 @@ journal = sec(
                     inner=True,
                 )
                 for image, alt, meta, title, excerpt in post_data
-            ]
-            + [col(34, [], inner=True)],
+            ],
             inner=True,
         )),
     ],
@@ -657,8 +666,7 @@ testimonials = sec(
             cls="adin-head",
         ),
         wrap(sec(
-            [col(33, [quote(text, name, job, avatar)], inner=True) for text, name, job, avatar in quotes]
-            + [col(34, [], inner=True)],
+            [col(33, [quote(text, name, job, avatar)], inner=True) for text, name, job, avatar in quotes],
             inner=True,
         )),
     ],
@@ -728,7 +736,7 @@ footer_brand = sec(
 footer = sec(
     [
         col(
-            34,
+            40,
             [
                 footer_brand,
                 p(
@@ -748,7 +756,7 @@ footer = sec(
             ],
         ),
         col(
-            22,
+            20,
             [
                 h("مسیرها", "h2", "adin-footer-heading"),
                 links(
@@ -764,7 +772,7 @@ footer = sec(
             ],
         ),
         col(
-            22,
+            20,
             [
                 h("خدمات", "h2", "adin-footer-heading"),
                 links(
@@ -779,7 +787,7 @@ footer = sec(
             ],
         ),
         col(
-            22,
+            20,
             [
                 h("تماس", "h2", "adin-footer-heading"),
                 links(

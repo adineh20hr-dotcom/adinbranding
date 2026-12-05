@@ -3,7 +3,7 @@ Theme Name: Adin Elementor
 Theme URI: https://adinbranding.com
 Author: Adinbranding
 Description: قالب مینیمال و راست‌به‌چپ آدین برندینگ برای ساخت کامل صفحه با المنتور. طراحی دارک لاکچری، رنگ‌های سرمه‌ای و فیروزه‌ای، فونت وزیرمتن.
-Version: 1.2.0
+Version: 1.3.1
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
@@ -34,8 +34,9 @@ Tags: rtl-language-support, custom-colors, custom-menu, editor-style, full-width
 
   --white: #FFFFFF;
   --text: rgba(255, 255, 255, 0.96);
-  --muted: rgba(233, 240, 255, 0.76);
-  --muted-strong: rgba(233, 240, 255, 0.9);
+  /* Secondary copy stays inside the brand's blue family, never neutral grey. */
+  --muted: #A9C4E4;
+  --muted-strong: #C9DCF2;
 
   --line: rgba(255, 255, 255, 0.12);
   --line-soft: rgba(255, 255, 255, 0.08);
@@ -505,14 +506,28 @@ a { color: inherit; text-decoration: none; }
   background: var(--navy);
   border-block: 1px solid var(--line-turq);
 }
-.adin-strip-text .elementor-widget-container p {
-  font-size: 0.8125rem;
+.adin-strip-text .elementor-widget-container {
+  font-size: 0.9375rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  color: rgba(255, 255, 255, 0.7);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  letter-spacing: 0.05em;
+  line-height: 2.1;
+  color: var(--turquoise-soft);
+  text-align: center;
+}
+.adin-strip-text .elementor-widget-container p {
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  text-align: inherit;
+}
+.adin-strip-dot {
+  display: inline-block;
+  margin-inline: 0.55em;
+  color: var(--turquoise);
+  font-size: 1.4em;
+  line-height: 0;
+  vertical-align: -0.1em;
 }
 
 /* ==========================================================================
@@ -580,6 +595,9 @@ a { color: inherit; text-decoration: none; }
 .elementor-section.adin-service--first { border-top: 0; }
 
 .adin-method-cards .elementor-widget:not(:last-child) { margin-bottom: 1rem; }
+/* The steps sit stacked in one column; a 100% height made every card as tall
+   as the whole column and pushed the footer down the page. */
+.adin-method-cards .adin-card { height: auto; }
 
 /* Method */
 .elementor-section.adin-method {
@@ -678,7 +696,7 @@ a { color: inherit; text-decoration: none; }
 .adin-footer-logo { max-width: 180px; }
 .adin-footer-logo img { width: 180px; height: auto; border-radius: 16px; }
 .adin-footer-brand .adin-brand-name .elementor-heading-title { color: var(--white); margin-top: 0.75rem; }
-.adin-footer-brand .adin-brand-suffix .elementor-heading-title { color: rgba(255, 255, 255, 0.66); }
+.adin-footer-brand .adin-brand-suffix .elementor-heading-title { color: var(--muted); }
 
 .adin-footer-heading .elementor-heading-title {
   font-family: var(--font);
@@ -932,3 +950,57 @@ a { color: inherit; text-decoration: none; }
 .elementor-page .adin-title .elementor-heading-title { color: var(--white); }
 .elementor-page .adin-card .elementor-icon-box-title,
 .elementor-page .adin-card .elementor-icon-box-title a { color: var(--white); }
+
+/* ==========================================================================
+   14. Brand colour lock
+   Elementor prints its kit palette (neutral greys) after this sheet and its
+   text-editor widgets render bare text without a <p>, so the container-level
+   selectors are re-asserted here with one extra level of specificity.
+   ========================================================================== */
+.elementor-page .adin-label .elementor-widget-container,
+.elementor-page .adin-label .elementor-widget-container p { color: var(--turquoise); }
+.elementor-page .adin-label--light .elementor-widget-container,
+.elementor-page .adin-label--light .elementor-widget-container p { color: var(--turquoise-soft); }
+.elementor-page .adin-intro .elementor-widget-container,
+.elementor-page .adin-intro .elementor-widget-container p { color: var(--muted); }
+.elementor-page .adin-sub .elementor-widget-container { color: var(--navy-text); }
+.elementor-page .adin-strip-text .elementor-widget-container,
+.elementor-page .adin-strip-text .elementor-widget-container p { color: var(--turquoise-soft); }
+.elementor-page .adin-num .elementor-heading-title { color: var(--turquoise); }
+.elementor-page .adin-card-title .elementor-heading-title { color: var(--white); }
+.elementor-page .adin-card-text .elementor-widget-container,
+.elementor-page .adin-card-text .elementor-widget-container p { color: var(--muted); }
+.elementor-page .adin-card .elementor-icon-box-description { color: var(--muted); }
+.elementor-page .adin-meta .elementor-widget-container,
+.elementor-page .adin-meta .elementor-widget-container p { color: var(--turquoise); }
+.elementor-page .adin-stats .elementor-icon-list-text { color: var(--muted); }
+.elementor-page .adin-tags .elementor-icon-list-text { color: var(--turquoise-soft); }
+.elementor-page .adin-quote .elementor-testimonial-content { color: var(--text); }
+.elementor-page .adin-quote .elementor-testimonial-name { color: var(--white); }
+.elementor-page .adin-quote .elementor-testimonial-job { color: var(--muted); }
+.elementor-page .adin-cta-title .elementor-heading-title { color: var(--white); }
+.elementor-page .adin-cta-text .elementor-widget-container,
+.elementor-page .adin-cta-text .elementor-widget-container p { color: var(--muted-strong); }
+.elementor-page .adin-cta-note .elementor-widget-container,
+.elementor-page .adin-cta-note .elementor-widget-container p { color: var(--muted); }
+.elementor-page .adin-mail .elementor-widget-container,
+.elementor-page .adin-mail .elementor-widget-container p { color: var(--turquoise-soft); }
+.elementor-page .adin-footer-heading .elementor-heading-title { color: var(--white); }
+.elementor-page .adin-footer-text .elementor-widget-container,
+.elementor-page .adin-footer-text .elementor-widget-container p { color: var(--muted); }
+.elementor-page .adin-footer-links .elementor-icon-list-text { color: var(--muted); }
+.elementor-page .adin-footer-bottom .elementor-widget-container,
+.elementor-page .adin-footer-bottom .elementor-widget-container p { color: var(--muted); }
+
+/* ==========================================================================
+   15. Column layout
+   Elementor rows only wrap below 1024px, so a section's head column and its
+   inner row were being squeezed side by side on desktop. Let the theme's
+   stacked layout wrap at every width.
+   ========================================================================== */
+.elementor-page .elementor-section.adin-sec > .elementor-container,
+.elementor-page .elementor-section.adin-footer > .elementor-container { flex-wrap: wrap; }
+
+/* Elementor ships no width class for this fraction; the nav row needs it.
+   The mobile/tablet nav rules override it with `width: auto !important`. */
+.elementor-page .elementor-col-55 { width: 55%; }
